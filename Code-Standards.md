@@ -329,3 +329,16 @@ This does NOT mean that you can access it everywhere like a global var. Instead,
 Isn't that confusing? 
 
 There is also an undocumented keyword called `static` that has the same behaviour as global but more correctly describes BYOND's behaviour. Therefore, we always use static instead of global where we need it, as it reduces suprise when reading BYOND code.
+
+#### Delta time
+All process procs that contain probability or damage calculation should take into account delta time. This allows for consistent results per real world second rather than per tick, especially if the hosting server is under heavy load. Not only does this make the average player experience more consistent but it's a lot easier to manage from a design point of view, otherwise we would need to re-tune every single thing that uses the tick rate if we ever wanted to change it.
+
+Example:
+```DM
+/obj/machinery/cell_charger/process(delta_time)
+	var/charge_rate = 20
+	charge(charge_rate * delta_time)
+```
+This will either increase or decrease the charge rate depending on the time between now and the last process tick, ensuring consistent results.
+
+Probability is a little bit more complicated, it's worth taking a look in ```maths.dm``` for an in depth explanation. Otherwise you're better off just using the define for it (also found in ```maths.dm``` ).

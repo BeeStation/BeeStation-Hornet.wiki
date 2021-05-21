@@ -330,7 +330,7 @@ Isn't that confusing?
 
 There is also an undocumented keyword called `static` that has the same behaviour as global but more correctly describes BYOND's behaviour. Therefore, we always use static instead of global where we need it, as it reduces suprise when reading BYOND code.
 
-#### Delta time
+$## Delta time
 All process procs that contain probability or damage calculation should take into account delta time. This allows for consistent results per real world second rather than per tick, especially if the hosting server is under heavy load. Not only does this make the average player experience more consistent but it's a lot easier to manage from a design point of view, otherwise we would need to re-tune every single thing that uses the tick rate if we ever wanted to change it.
 
 Example:

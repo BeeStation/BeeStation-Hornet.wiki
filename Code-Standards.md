@@ -98,6 +98,14 @@ Copying code from one place to another may be suitable for small, short-time pro
 
 Instead you can use object orientation, or simply placing repeated code in a function, to obey this specification easily.
 
+### No huge files
+
+Avoid huge files with a ton of different behaviours in them. Large files are difficult to read and make modification/refactoring harder.
+Where possible, split larger files down into multiple smaller files that manage a single datum.
+As a decent guideline, files exceeding 300 lines are considered to be pretty big and should be reduced if possible.
+
+For example, a magical item that has different effects will be more readable and easier to modify if its effects are split across many different files, rather than placed into 1 file containing 2000 lines.
+
 ### Startup/Runtime tradeoffs with lists and the "hidden" init proc
 First, read the comments in [this BYOND thread](http://www.byond.com/forum/?post=2086980&page=2#comment19776775), starting where the link takes you.
 

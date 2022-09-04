@@ -98,6 +98,19 @@ Copying code from one place to another may be suitable for small, short-time pro
 
 Instead you can use object orientation, or simply placing repeated code in a function, to obey this specification easily.
 
+### Readable Line Lengths
+
+Comments should generally appear above the line of code they are commenting on if the line length is extremely long.
+Any lists and strings that are extremely long should be made multiline.
+
+```dm
+// An example of a multi-line list
+var/list/a = list(
+  "hello",
+  "hi!",
+)
+```
+
 ### No huge files
 
 Avoid huge files with a ton of different behaviours in them. Large files are difficult to read and make modification/refactoring harder.

@@ -2,7 +2,9 @@ As mentioned before, you are expected to follow these standards in order to make
 
 ### Code Maintaining
 
-Beestation is a very large codebase and as such, requires a lot of maintenance in order to prevent the buildup of bugs, runtimes and other forms of technical debt from overwhelming the code and making development impossible. As such, authors of new features are asked to spend some time creating fixes and refactors in order to have those new features or balance changes accepted. Any contributors who we feel like are strictly making feature or balance changes without any PRs that help improve codebase maintainability may be asked to create some fixes first, failing this a maintainer may freely close any feature PRs if the author doesn't compensate the codebase with fixes.
+Beestation is a very large codebase and as such, requires a lot of maintenance in order to prevent the buildup of bugs, runtimes and other forms of technical debt from overwhelming the code and making development impossible. As such, authors of new features are asked to spend some time creating fixes and refactors in order to have those new features or balance changes accepted.
+
+Any contributors who we feel like are strictly making feature or balance changes without any PRs that help improve codebase maintainability may be asked to create some fixes first, failing this a maintainer may freely close any feature PRs if the author doesn't compensate the codebase with fixes.
 
 In addition to this, balance PRs from authors that have no prior PRs that improve the maintainability of the codebase (fixes/refactors) may be freely closed by a maintainer.
 

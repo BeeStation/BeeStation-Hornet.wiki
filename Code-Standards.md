@@ -104,6 +104,42 @@ Copying code from one place to another may be suitable for small, short-time pro
 
 Instead you can use object orientation, or simply placing repeated code in a function, to obey this specification easily.
 
+### Reduce module scope
+
+Adding new variables/procs to all types should be avoided if it is only used on a small number of types or in a single place. Instead, use a method that limits the scope of the changes to the item you are adding (With a lookup table, for example).
+
+**Bad:**
+
+```dm
+/mob
+  //This variable is only ever used by a single item, creating a variable that doesn't need to exist on all mobs
+  var/can_pet = FALSE
+
+/mob/dog
+  can_pet = TRUE
+
+/mob/cat
+  can_pet = TRUE
+
+/obj/item/auto_petter
+
+/obj/item/auto_petter/proc/check_mob(mob/target)
+  return target.can_pet
+```
+
+**Good:**
+
+```dm
+/obj/item/auto_petter
+  //Lookup table only exists on this item, if we want to remove this item then its easy,
+  //Just delete this file!
+  //Static to save on init times and memory usage (Very slightly).
+  var/static/list/affected_types = list(/mob/cat, /mob/dog)
+
+/obj/item/auto_petter/proc/check_mob(mob/target)
+  return affected_types[target.type]
+```
+
 ### Readable Line Lengths
 
 Comments should generally appear above the line of code they are commenting on if the line length is extremely long.

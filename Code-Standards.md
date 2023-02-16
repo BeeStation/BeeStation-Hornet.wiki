@@ -135,8 +135,8 @@ Adding new variables/procs to all types should be avoided if it is only used on 
   //Just delete this file!
   //Static to save on init times and memory usage (Very slightly).
   var/static/list/affected_types = list(
-    /mob/cat = 1,
-    /mob/dog = 1
+    /mob/cat = TRUE,
+    /mob/dog = TRUE
   )
 
 /obj/item/auto_petter/proc/check_mob(mob/target)

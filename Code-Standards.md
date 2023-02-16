@@ -140,6 +140,8 @@ Adding new variables/procs to all types should be avoided if it is only used on 
   return affected_types[target.type]
 ```
 
+**Note that this approach is not always better, you will have to determine what the best approach to take when creating features like this.**
+
 ### Readable Line Lengths
 
 Comments should generally appear above the line of code they are commenting on if the line length is extremely long.

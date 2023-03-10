@@ -8,3 +8,8 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 ## Contents
 
+### Coding
+
+[[Code-Standards]]
+
+### Design

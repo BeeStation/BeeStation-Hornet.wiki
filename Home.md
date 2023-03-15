@@ -13,3 +13,5 @@ It is recommended you get to know these guidelines before contributing, as they 
 [[Code-Standards]]
 
 ### Design
+
+[[Design-Guidelines]]

@@ -48,7 +48,7 @@ As a whole, feature design should encourage roleplay and create interesting stor
 - Long range teleportation is still an experimental technology that Nanotrasen is trying to focus on
 - Shuttles/Ships can move between galaxies at a relatively high speed, but long-distance travel is still quite slow (leading to the reason why the sector SS13 is located in is so isolated)
 - Nanotrasen should primarily utilise energy weapons.
-- Syndicate factions should only use ballistic weapons and doesn't manufactor energy weapons.
+- Syndicate factions should only use ballistic weapons and doesn't manufacture energy weapons.
 
 Players should be encouraged to build up stories for their characters, or be provided with some context about their situation in order to allow for roleplaying that situation (Traitors could be provided with a reason for their employment with the syndicate for example).
 

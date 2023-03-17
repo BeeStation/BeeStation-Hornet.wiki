@@ -14,4 +14,4 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 ### Design
 
-[[Design-Guidelines]]
+[[Design-Goals]]

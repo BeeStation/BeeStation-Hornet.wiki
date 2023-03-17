@@ -91,6 +91,10 @@ Currently science is a set of non-interconnected mechanics which mostly require 
 **Proposed Changes:**
 A large scale rework is required in my opinion, see [[Anomaly Science Design Document]] for the current proposed rework.
 
+### Exploration
+
+See [[Off-Station to Station relationship]]
+
 ## Engineering
 
 Responsible for providing power to the station, managing that power network's supply/demand and fixing any damage to the station.
@@ -115,6 +119,10 @@ Responsible for managing the station's internal resource network, importing mate
 - Other departments should be interacting with cargo for supplies in some capacity.
 - There should be thought behind ordering supplies from cargo, rather than having a task that needs to be completed at the start of the round (get mats becoming choose between which weapons you wish to order for the armoury as an example)
 - Materials should feel valuable and the player should feel like they are consuming materials. (Right now materials go into the ore silo and get converted into some magic state where anyone can use it without feeling like they are consuming any materials)
+
+### Mining
+
+See [[Off-Station to Station relationship]]
 
 ### Economy
 

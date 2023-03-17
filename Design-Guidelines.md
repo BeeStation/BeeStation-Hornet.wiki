@@ -93,7 +93,7 @@ A large scale rework is required in my opinion, see [[Anomaly Science Design Doc
 
 ### Exploration
 
-See [[Off-Station to Station relationship]]
+See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Guidelines#off-station-to-station-relationship)
 
 ## Engineering
 
@@ -122,7 +122,7 @@ Responsible for managing the station's internal resource network, importing mate
 
 ### Mining
 
-See [[Off-Station to Station relationship]]
+See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Guidelines#off-station-to-station-relationship)
 
 ### Economy
 

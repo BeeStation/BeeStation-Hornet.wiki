@@ -7,8 +7,6 @@ Proposed changes may be provided for some options, however alternatives are avai
 SS13 is not a typical game where players are given a goal to complete and must work towards it, the only objective specified is to survive with players making their own goals throughout a round.
 SS13 functions more like a story engine rather than a game, making interesting events through the interactions between players and mechanics.
 
-## Player Experience Goals
-
 There should be a main storyline, the actions and decisions of players should influence this story and the storyline should influence the players.
 
 # Project Overview
@@ -45,13 +43,7 @@ As a whole, feature design should encourage roleplay and create interesting stor
 
 9. Game mechanics should be able to be figured out in game, either through experimentation or communication (Using the wiki books doesn't count). You should be able to figure out the basics of a job/mechanic in game, and be able to figure out any advanced concepts/interactions via experimentaion.
 
-# Theme
-
-**This is something I want to focus on a bit more.**
-
-The theme should keep many of the comedic/goofy elements but shouldn't be the entirity of something.
-
-The tone I'd like to have is something more serious/dark with those comedic elements creating some contrast without completly overtaking the overall environment.
+# Theme Related Stuff
 
 - Occult related features should tie in with the current state of magic/cult and not introduce an entirely new and opposing lore elements.
 - Advanced AI are still an experimental technology and are difficult to control.

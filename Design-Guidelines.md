@@ -102,9 +102,11 @@ Responsible for providing power to the station, managing that power network's su
 
 **Note that I'm not really sure what position service should be in, as they exist mostly as flavour roles.**
 
-Server are the roleplay department, which makes it incredibly hard to mechanically encourage roleplay and interaction.
+Server are basically the roleplay department, which makes it incredibly hard to mechanically encourage roleplay and interaction.
 
-I am not really sure where the direction of service should go but I'll label out the issues in case it helps:
+### Botany
+
+As mentioned before, the reliance on chemists for a constant high supply of unstable mutagen created a weak and frustrating interaction rather than one that required meaningful interaction. A better solution would be to have botanists require a variety of chemicals in order to mutate plants, with the chemicals getting more complex for higher tier/better mutations. Some of these chemicals could require chemicals only obtainable from botany, which could also be used for better medicine and general purpose chems, creating a mutually beneficial relationship.
 
 ## Cargo
 

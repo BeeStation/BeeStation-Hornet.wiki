@@ -58,16 +58,11 @@ Players should be encouraged to build up stories for their characters, or be pro
 
 - Character should be important, player skill should not result in huge power inbalances that can turn the tide of some combat. (An unarmed, high skilled assistant should have trouble defeating a more heavilly armed antagonist played by a lower skilled player).
 
-*Previously, we have attempted to make combat strictly deterministic, removing all random elements from it. This worked since the previous random mechanics didn't reduce the inbalance of player skill, but the inbalance of character weaponry.
-Take old disarming for example. Previously, this mechanic could allow anyone to get lucky and randomly steal the weapon of an opponent. This allowed unarmed players to have a fighting chance against significantly stronger opponents in game. This mechanic did reduce the dependance on player skill, but also reduced the dependence on character skill resulting in combat being almost entirely on luck rather than character.
-An example of mechanics that could be effective would be randomised damage ranges for components influenced by a character's skill value. A system like this would put emphasis on character skill as well as the strength of items the character is holding while slightly reducing the overall impact of pure player skill.
-There are other ways to approach this problem, having higher combat skills could make attacking easier (directional based attacks) meaning that as your character becomes more skilled, player skill is less necessary and combat is easier.*
-
 - Interesting story-building events / roleplay mechanics should be encouraged over raw combat. Tactics involving talking, blackmailing or building interesting characters and events should be more effective than tackling a problem with pure firepower.
 
 *Tactics involving talking and creating interesting events should be more effective than murderboning (Going on a killing spree against security or anyone who opposses you).
 Security should never be fully defeated in a round based on covert antagonists. In a traitor or changeling gamemode, killing every single member of security should be basically impossible.
-On the flip side of this, civillians should be weak against antagonists and be able to be caught in situations where fighting back is futile.*
+On the flip side of this, civillians should be weak against antagonists and be able to be caught in situations where fighting back is futile, forcing them into following on with the scenario playing out.*
 
 # Department Overview
 

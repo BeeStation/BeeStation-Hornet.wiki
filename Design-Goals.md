@@ -121,6 +121,7 @@ See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStati
 
 - Regular player's money should be able to purchase items reasonably.
 - Department money should also be able to purchase items reasonably.
+- Players should be encouraged to spend money (Potentially via some kind of inflation mechanic)
 
 **Proposed Changes**: 
 - 2 currency system, 1 for departmental budgets and 1 for players

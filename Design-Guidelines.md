@@ -82,12 +82,6 @@ If subordinates are not working / ignoring orders, then they should have the cap
 
 We should move away from the idea that command jobs are just a regular person at that job, but more effective.
 
-**Proposed Changes:**
-- Command app on PDAs
-- Command app can allow for giving orders to crewmembers and seeing which tasks each crewmember has assigned to them
-- Subordinates will have a reminder of their tasks on their PDA and a button to indicate that they have completed the task.
-- The command app shows request console requests on it and allows you to send messages in response to them
-
 ## Science
 
 Responsible for researching the unknown and unlocking better technology for the station. They unlock the upgrades that push the station into the late-game.
@@ -95,7 +89,7 @@ Responsible for researching the unknown and unlocking better technology for the 
 Currently science is a set of non-interconnected mechanics which mostly require a single person working on them for a long time with no outside interaction. Many of these features are detrimental to the game (Toxin bombs, xenobiology powergaming). 
 
 **Proposed Changes:**
-A large scale rework is required in my opinion, see [[Anomaly Science Design Document]] for the proposed rework.
+A large scale rework is required in my opinion, see [[Anomaly Science Design Document]] for the current proposed rework.
 
 ## Engineering
 

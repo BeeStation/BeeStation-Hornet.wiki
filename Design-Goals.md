@@ -43,6 +43,8 @@ As a whole, feature design should encourage roleplay and create interesting stor
 
 # Theme Related Stuff
 
+> Note that this section is largely TODO and needs a significant amount of discussion and work from anyone with sufficient writing skills.
+
 - Occult related features should tie in with the current state of magic/cult and not introduce an entirely new and opposing lore elements.
 - Advanced AI are still an experimental technology and are difficult to control.
 - Long range teleportation is still an experimental technology that Nanotrasen is trying to focus on

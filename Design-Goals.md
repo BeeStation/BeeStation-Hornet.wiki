@@ -88,7 +88,7 @@ A large scale rework is required in my opinion, see [[Anomaly Science Design Doc
 
 ### Exploration
 
-See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Guidelines#off-station-to-station-relationship)
+See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Goals#off-station-to-station-relationship)
 
 ## Engineering
 

@@ -182,7 +182,7 @@ Additional species should offer a unique enough gameplay experience when compare
 
 Species changes may be rejected for any reason, especially when they apply to moth/felinid.
 
-Due to the nature of species changes, they must be approved by a maintainer (This is mainly due to the fact that once a species is in and characters are created around that species, changing it in a significant way or removing it will affect those characters which may lead to some upset amongst players).
+Due to the nature of species changes, they must be approved by a maintainer. This is mainly due to the fact that once a species is in and characters are created around that species, changing it in a significant way or removing it will affect those characters which may lead to some upset amongst players.
 
 ## Greentext
 

@@ -175,8 +175,11 @@ Todo
 ## Species
 
 Additional species that are human/animal hybrids will be rejected.
+
 Additional species should offer a unique enough gameplay experience when compared to a human character.
+
 Species changes may be rejected for any reason, especially when they apply to moth/felinid.
+
 Due to the nature of species changes, they must be approved by a maintainer (It is very difficult to remove a species that may be negative for the game once there are existing characters revolving around that species).
 
 ## Greentext

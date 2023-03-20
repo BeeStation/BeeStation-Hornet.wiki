@@ -174,7 +174,7 @@ Todo
 
 ## Species
 
-Additional species that are human/animal hybrids will be rejected.
+Additional species that are just human/animal hybrids will be rejected (Humanoid species which aren't human/animal hybrids are probably fine, this will be looked at on a case-by-case basis).
 
 Additional species should offer a unique enough gameplay experience when compared to a human character.
 

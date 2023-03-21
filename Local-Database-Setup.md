@@ -37,7 +37,7 @@ You can name it anything at this step. The default config is `ss13beedb`, so go 
 
 ![image](https://user-images.githubusercontent.com/10366817/226750893-30f99437-f057-4df0-abf5-7fdf6a058b24.png)
 
-Select the database you just created and then go to `File -> Open SQL File` and open the file `beestation_schema.sql` file located at `SQL/beestation_schema.sql`. You can also find it [https://raw.githubusercontent.com/BeeStation/BeeStation-Hornet/master/SQL/beestation_schema.sql here], but it may be newer than the version you are using. If it asks you to auto-detect, hit Yes. Ignore any "access violation" errors, the import works anyway.
+Select the database you just created and then go to `File -> Open SQL File` and open the file `beestation_schema.sql` file located at `SQL/beestation_schema.sql`. You can also find it [here](https://raw.githubusercontent.com/BeeStation/BeeStation-Hornet/master/SQL/beestation_schema.sql), but it may be newer than the version you are using. If it asks you to auto-detect, hit Yes. Ignore any "access violation" errors, the import works anyway.
 
 ![image](https://user-images.githubusercontent.com/10366817/226751019-4fbfd2e7-4b28-4556-9aed-72f7250dfe35.png)
 ![image](https://user-images.githubusercontent.com/10366817/226751081-aebf3ee7-ad12-49a5-9813-b3b86633abc4.png)

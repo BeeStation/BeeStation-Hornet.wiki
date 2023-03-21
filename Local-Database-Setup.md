@@ -4,7 +4,7 @@ Since savefiles no longer store character info, your character and preferences w
 
 ## Setup MariaDB (Windows)
 
-Download and install [MariaDB Community Server](https://mariadb.com/downloads/mariadb-tx) for your operating system. Be sure to install the following components:
+Download and install [MariaDB Community Server](https://mariadb.com/downloads/) for your operating system. Be sure to install the following components:
 
 * Database Instance
 * Client Programs

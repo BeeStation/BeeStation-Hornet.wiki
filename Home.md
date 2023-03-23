@@ -14,6 +14,8 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 [[Local-Database-Setup]]
 
+[[Version-Control-Guide]]
+
 ### Design
 
 [[Design-Goals]]

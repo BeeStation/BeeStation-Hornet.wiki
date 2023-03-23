@@ -110,7 +110,7 @@ The inferred history here is the variable was named `variable`, and the current 
 
 ### Mapping Conflicts
 
-DMM files are impossible to merge via text, so we have tooling in the repository to automatically merge the.
+DMM files are impossible to merge via text, so we have tooling in the repository to automatically merge them.
 
 Run `tools/mapmerge2/Resolve Map Conflicts`
 

@@ -149,3 +149,51 @@ Run `tools/dmi/Resolve Icon Conflicts`
 ### Automatic Merge Conflict Resolution
 
 Also, perk of using command line, if you want git to **AUTO MERGE DMI and DMM**, as well as auto-cleanup your maps on commit, just run `tools/hooks/Install`. No need to run them manually anymore, they will run automatically if you merge or commit.
+
+## Making a basic PR with command line
+
+First, you'll need to clone the repository:
+
+`git clone https://github.com/BeeStation/BeeStation-Hornet/`
+
+Then, change directories into the repository with `cd`.
+
+You will now need to create a branch for your changes, using the master branch for PRs is bad practice.
+
+`git branch my-pr-that-does-something`
+
+Now the branch is created, but you need to "check it out", or switch to it:
+
+`git checkout my-pr-that-does-something`
+
+Make any changes in VSCode. When you're done, run:
+
+`git status`
+
+Notice what files now have "unstaged changes". Any files you do NOT want changes in, run
+
+`git checkout HEAD (filepath)`
+
+This will delete unwanted changes on your local filesystem.
+
+Any files you DO want to PR changes to, run
+
+`git add (filepath)`, or if you want to add all files, use `.` as the filepath.
+
+Now run `git status`, and confirm all the changes you want are staged.
+
+Now you're ready to commit. Run:
+
+`git commit -m "Put a summary of your changes here"`
+
+This will create a commit and add it to the current branch. Run `git log` to see the commit history. You can exit with `q` and navigate with arrows.
+
+That worked, so now you just need to push the changes to your fork of the repository. So go on GitHub and press the fork button on the top right of BeeStation-Hornet, and you'll be taken to your new fork repository. You need to add this as a remote on your local client.
+
+`git remote add fork https://github.com/itsmeowForks/BeeStation-Hornet/` (change this to your fork's link)
+
+Then, you can push to a branch on your fork.
+
+`git push -u fork my-pr-that-does-something` - The `-u` here tells Git to save that this is the path to remote. This means that when you run `git push` without passing a remote or branchname, it will know where to push the next time. The same applies to `git pull`.
+
+Done! Now go to your fork on GitHub and refresh, you'll see something like "changes have recently been pushed to branch my-pr-that-does-something" with a big "Open pull request" button. Press that and make sure it's going to the main repository. You can also do this manually from the Pull Requests tab on your fork.

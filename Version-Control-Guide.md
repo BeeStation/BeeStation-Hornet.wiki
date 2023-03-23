@@ -19,6 +19,8 @@ As long as the email you put is added to your GitHub account it will work fine a
 
 **HEAD:** Term for the current location on the "commit tree", basically your current location in history.
 
+**Detached HEAD:** A state the client can be in, where the history is at a specific point in time, but not attached to a branch. Committing changes is not possible unless the HEAD is re-attached by checking out a branch.
+
 **Staging:** an in-between state of your local filesystem and a commit. This is so you can have some changes locally but not commit all of them.
 
 **Commit:** a collection of changes, applied as a "patch" onto the previous (parent) commit. Think of it as a chain link that contains a snapshot of the repository at that time

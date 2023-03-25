@@ -20,6 +20,22 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 Once you have got accustomed to our development ideas, a list of guides for development can be found on the beestation wiki, see https://wiki.beestation13.com/view/Development for more details.
 
-[[Local-Database-Setup]]
+### Development
 
-[[Version-Control-Guide]]
+[[Local-Database-Setup]] - A set of instructions for configuring the local database for testing purposes
+
+[[Version-Control-Guide]] - A guide for dealing with the pains of version control
+
+### Coding
+
+[Guide to coding](https://hackmd.io/@BdkEQ8tISgW8Pbn2OquQxQ/B1SeqStVq) - A comprehensive guide for setting up the repository, creating a new item and then PRing it to the game.
+
+[Guide to hard-dels](https://hackmd.io/@PowerfulBacon/guide_to_harddels) - A short, informational guide about hard-dels and how to prevent them. It is important that you understand references and hard-dels before making any object references inside byond.
+
+### Spriting
+
+[Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting) - A (somewhat outdated) guide to creating sprites for SS13
+
+### Mapping
+
+[Guide to mapping](https://wiki.beestation13.com/view/Guide_to_mapping) - A guide for creating new maps

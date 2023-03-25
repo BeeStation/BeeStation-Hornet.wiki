@@ -12,13 +12,11 @@ The github wiki will be used primarilly for moderated pages such as the guidelin
 
 ### Coding
 
-|[[Code-Standards]]|The full set of code standards that will be enforced on our code by maintainers.|
-|-|-|
+[[Code-Standards]] - The full set of code standards that will be enforced on our code by maintainers.
 
 ### Design
 
-|[[Design-Goals]]|A document outlining our ideal state of design that features should be bringing us towards.|
-|-|-|
+[[Design-Goals]] - A document outlining our ideal state of design that features should be bringing us towards.
 
 ## Guides
 
@@ -28,22 +26,20 @@ The following guides have been created by maintainers. If you have created a gui
 
 ### Development
 
-|[[Local-Database-Setup]]|A set of instructions for configuring the local database for testing purposes.|
-|-|-|
-|**[[Version-Control-Guide]]**|**A guide for dealing with the pains of version control.**|
+[[Local-Database-Setup]]|A set of instructions for configuring the local database for testing purposes.
+
+[[Version-Control-Guide]] - A guide for dealing with the pains of version control.
 
 ### Coding
 
-|[Guide to coding](https://hackmd.io/@BdkEQ8tISgW8Pbn2OquQxQ/B1SeqStVq)|A comprehensive guide for setting up the repository, creating a new item and then PRing it to the game.|
-|-|-|
-|**[Guide to hard-dels](https://hackmd.io/@PowerfulBacon/guide_to_harddels)**|**A short, informational guide about hard-dels and how to prevent them. It is important that you understand references and hard-dels before making any object references inside byond.**|
+[Guide to coding](https://hackmd.io/@BdkEQ8tISgW8Pbn2OquQxQ/B1SeqStVq) - A comprehensive guide for setting up the repository, creating a new item and then PRing it to the game.
+
+[Guide to hard-dels](https://hackmd.io/@PowerfulBacon/guide_to_harddels) - A short, informational guide about hard-dels and how to prevent them. It is important that you understand references and hard-dels before making any object references inside byond.
 
 ### Spriting
 
-|[Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting)|A (somewhat outdated) guide to creating sprites for SS13.|
-|-|-|
+[Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting) - A (somewhat outdated) guide to creating sprites for SS13.
 
 ### Mapping
 
-|[Guide to mapping](https://wiki.beestation13.com/view/Guide_to_mapping)|A guide for creating new maps.|
-|-|-|
+[Guide to mapping](https://wiki.beestation13.com/view/Guide_to_mapping) - A guide for creating new maps.

@@ -22,9 +22,9 @@ Once you have got accustomed to our development ideas, a list of guides for deve
 
 ### Development
 
-[[Local-Database-Setup]] - A set of instructions for configuring the local database for testing purposes
+[[Local-Database-Setup]] - A set of instructions for configuring the local database for testing purposes.
 
-[[Version-Control-Guide]] - A guide for dealing with the pains of version control
+[[Version-Control-Guide]] - A guide for dealing with the pains of version control.
 
 ### Coding
 
@@ -34,8 +34,8 @@ Once you have got accustomed to our development ideas, a list of guides for deve
 
 ### Spriting
 
-[Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting) - A (somewhat outdated) guide to creating sprites for SS13
+[Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting) - A (somewhat outdated) guide to creating sprites for SS13.
 
 ### Mapping
 
-[Guide to mapping](https://wiki.beestation13.com/view/Guide_to_mapping) - A guide for creating new maps
+[Guide to mapping](https://wiki.beestation13.com/view/Guide_to_mapping) - A guide for creating new maps.

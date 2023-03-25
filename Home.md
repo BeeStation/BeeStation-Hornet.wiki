@@ -10,11 +10,11 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 ### Coding
 
-[[Code-Standards]]
+[[Code-Standards]] - The full set of code standards that will be enforced on our code by maintainers.
 
 ### Design
 
-[[Design-Goals]]
+[[Design-Goals]] - A document outlining our ideal state of design that features should be bringing us towards.
 
 ## Guides
 

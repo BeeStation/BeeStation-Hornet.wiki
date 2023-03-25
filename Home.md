@@ -12,10 +12,12 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 [[Code-Standards]]
 
-[[Local-Database-Setup]]
-
-[[Version-Control-Guide]]
-
 ### Design
 
 [[Design-Goals]]
+
+## Guides
+
+[[Local-Database-Setup]]
+
+[[Version-Control-Guide]]

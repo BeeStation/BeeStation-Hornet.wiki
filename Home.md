@@ -6,6 +6,8 @@ Here you will find some information about important developer information such a
 
 It is recommended you get to know these guidelines before contributing, as they will be enforced by maintainers.
 
+The github wiki will be used primarilly for moderated pages such as the guidelines. See the guides section and the [official wiki](https://wiki.beestation13.com) for useful guides and tips regarding development
+
 ## Contents
 
 ### Coding

@@ -22,6 +22,8 @@ The github wiki will be used primarilly for moderated pages such as the guidelin
 
 Once you have got accustomed to our development ideas, a list of guides for development can be found on the beestation wiki, see https://wiki.beestation13.com/view/Development for more details.
 
+The following guides have been created by maintainers. If you have created a guide that you would like to share with people, you may add it to the [development page](https://wiki.beestation13.com/view/Development) of the main wiki.
+
 ### Development
 
 [[Local-Database-Setup]] - A set of instructions for configuring the local database for testing purposes.

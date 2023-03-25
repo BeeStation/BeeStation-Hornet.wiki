@@ -18,6 +18,8 @@ It is recommended you get to know these guidelines before contributing, as they 
 
 ## Guides
 
+Once you have got accustomed to our development ideas, a list of guides for development can be found on the beestation wiki, see https://wiki.beestation13.com/view/Development for more details.
+
 [[Local-Database-Setup]]
 
 [[Version-Control-Guide]]

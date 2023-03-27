@@ -26,7 +26,7 @@ The following guides have been created by maintainers. If you have created a gui
 
 ### Development
 
-[[Local-Database-Setup]] - A set of instructions for configuring the local database for testing purposes.
+[Local Database Setup](https://wiki.beestation13.com/view/Working_with_the_database#Database_Setup) - A set of instructions for configuring the local database for testing purposes.
 
 [[Version-Control-Guide]] - A guide for dealing with the pains of version control.
 

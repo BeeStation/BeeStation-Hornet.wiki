@@ -410,3 +410,20 @@ Example:
 This will either increase or decrease the charge rate depending on the time between now and the last process tick, ensuring consistent results.
 
 Probability is a little bit more complicated, it's worth taking a look in ```maths.dm``` for an in depth explanation. Otherwise you're better off just using the define for it (also found in ```maths.dm``` ).
+
+## Text Formatting
+
+### Correct Spans
+
+When sending messages to the user, they should always be wrapped in a span that makes sense.
+All spans must be closed with `</span>`
+
+`<span class='notice'>`: For informational messages such as installing batteries, turning on stun batons etc.
+
+`<span class='warning'>`: For indicating that an action cannot take place, a machine malfunctioning or anything else bad but not posing direct danger to the user.
+
+`<span class='userdanger'>`: For when the user is performing a dangerous action or coming to harm.
+
+`<span class='danger'>`: For when someone else is performing a dangerous action or coming to harm.
+
+You may see the stylesheet for more niche spans (Ctrl-shift-f and search for .userdanger in VS code).

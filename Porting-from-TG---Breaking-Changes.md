@@ -1,7 +1,7 @@
 This is a list of all the breaking changes for which you might encounter issues when porting from /TG/ to bee. Whenever doing a port, you should check through this list as a checklist.
 Please ping the Head Developer or a maintainer on discord when making changes that may create breaking changes for ports.
 
-**This list does not include changes that should be obvious, such as signals being split across multiple files. This is a list of things that will compile but are wrong.**
+**This list does not include changes that should be obvious, such as signals being split across multiple files. This is a list of things that will compile and might work but are wrong.**
 
 ## Atoms
 

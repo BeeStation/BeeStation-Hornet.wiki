@@ -2,6 +2,8 @@ Note that this is subject to constant change, it is very hard to state why somet
 
 Proposed changes may be provided for some options, however alternatives are available and discussion about them is always open in either discord for ideation and github discussions for full-scale design documents. Changes that are close to the proposed changes are likely to be accepted and prioritised as PRs.
 
+**Any new content added to the game should generally follow these rules.**
+
 # What is the game?
 
 SS13 is not a typical game where players are given a goal to complete and must work towards it, the only objective specified is to survive with players making their own goals throughout a round.
@@ -190,3 +192,7 @@ Due to the nature of species changes, they must be approved by a maintainer. Thi
 
 It is important to understand that removing greentext will not remove goal-hunting behaviour from players. Even without a reward for completing their objectives, win-driven players are given a goal then they will work towards it and attempt to complete it. The ideal solution to goalhunting would be to make the player goals align with the goals that we want them to have. This intrinsicly requires rethinking how objectives work in order to be more open in order to allow for engaging RP methods to be effective at completing them.
 Removing greentext may be a part of some reworks (See objectiveless [[Changelings]] proposal), however will not alone solve any problems.
+
+## Conversion Based Antagonists
+
+Conversion based antagonists should be easy to understand for a new player being converted into them, and there should be a clear indication of actions that they can perform to help their team

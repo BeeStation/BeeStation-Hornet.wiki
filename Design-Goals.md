@@ -37,7 +37,7 @@ As a whole, feature design should encourage roleplay and create interesting stor
 
 7. Any content added to the repository must follow the discord and game-server rules. The rules should be applied more strictly to the repo, and anything that could be considered to be in a 'grey area' should not be allowed (Names that would be fine if someone called themselves it, but are likely to cause accidental rule violations in certain circumstances should not be default names).
 
-10. Content that directly references players of the game, or active characters created by players of the game, will be rejected. (For the sake of freedom, references may be added for particularly influential people/events in a minor way, such as on Centcom, but this is up to the Beestation head's discretion.). You may create new characters for the sake of story, but these shouldn't be references to characters that are played in the game server.
+10. Content that directly references players of the game, or in-game characters created or used by players of the game, will be rejected. (For the sake of freedom, references may be added for particularly influential people/events in a minor way, such as on Centcom, but this is up to the Beestation head's discretion.). You may create new characters for the sake of story, but these shouldn't be references to characters that are played in the game server.
 
 # Accessability
 

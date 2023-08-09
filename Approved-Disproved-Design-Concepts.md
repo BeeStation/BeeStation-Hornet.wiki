@@ -4,7 +4,7 @@ This page is a list of design concepts that have been explicitly approved or dis
 
 ## Round-Impacting Gamemodes (Head-Developer)
 
-- Gamemodes which heavily impact the flow of the round are often seen as fun and more interesting by the majority of players.
+- Gamemodes which heavily impact the flow of the round are often seen as fun and more interesting by the majority of players, although these chaotic rounds need to be kept in moderation.
 - In general, we want gamemodes to create stories and bring players into interacting in interesting ways. This interaction may come from being forced to cooperate with teammates in order to achieve an objective, an enemy which you cannot talk out of performing a certain action isn't inherently bad for interaction and the creation of narratives.
 - A balance needs to be achieved with minor antagonists that can be reasoned with and antagonists that have a global impact on the round which may force combative scenarios.
 - Conversion antagonists should **not** have mechanically optional conversions. The ability to accept/reject antagonist opportunities leads to frustration on the antagonist's part, results in players completely ignoring/rejecting the narrative of the round and players who take the antagonists are more likely to be those that do not consider RP scenarios.

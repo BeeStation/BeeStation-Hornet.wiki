@@ -2,13 +2,10 @@ This page is a list of design concepts that have been explicitly approved or dis
 
 # Species
 
-Additional species that are just human/animal hybrids will be rejected (Humanoid species which aren't human/animal hybrids are probably fine, this will be looked at on a case-by-case basis).
-
-Additional species should offer a unique enough gameplay experience when compared to a human character.
-
-Species changes may be rejected for any reason, especially when they apply to moth/felinid.
-
-Due to the nature of species changes, they must be approved by a maintainer. This is mainly due to the fact that once a species is in and characters are created around that species, changing it in a significant way or removing it will affect those characters which may lead to some upset amongst players.
+- Additional species that are just human/animal hybrids will be rejected (Humanoid species which aren't human/animal hybrids are probably fine, this will be looked at on a case-by-case basis).
+- Additional species should offer a unique enough gameplay experience when compared to a human character.
+- Species changes may be rejected for any reason, especially when they apply to moth/felinid.
+- Due to the nature of species changes, they must be approved by a maintainer. This is mainly due to the fact that once a species is in and characters are created around that species, changing it in a significant way or removing it will affect those characters which may lead to some upset amongst players.
 
 # Antagonists / Gamemodes
 

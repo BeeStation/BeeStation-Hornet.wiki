@@ -175,24 +175,3 @@ Security vs Antagonist dynamic should be a long term, difficult battle where bot
 # Off-Station to Station Relationship
 
 Todo
-
-# Specific Features
-
-## Species
-
-Additional species that are just human/animal hybrids will be rejected (Humanoid species which aren't human/animal hybrids are probably fine, this will be looked at on a case-by-case basis).
-
-Additional species should offer a unique enough gameplay experience when compared to a human character.
-
-Species changes may be rejected for any reason, especially when they apply to moth/felinid.
-
-Due to the nature of species changes, they must be approved by a maintainer. This is mainly due to the fact that once a species is in and characters are created around that species, changing it in a significant way or removing it will affect those characters which may lead to some upset amongst players.
-
-## Greentext
-
-It is important to understand that removing greentext will not remove goal-hunting behaviour from players. Even without a reward for completing their objectives, win-driven players are given a goal then they will work towards it and attempt to complete it. The ideal solution to goalhunting would be to make the player goals align with the goals that we want them to have. This intrinsicly requires rethinking how objectives work in order to be more open in order to allow for engaging RP methods to be effective at completing them.
-Removing greentext may be a part of some reworks (See objectiveless [[Changelings]] proposal), however will not alone solve any problems.
-
-## Conversion Based Antagonists
-
-Conversion based antagonists should be easy to understand for a new player being converted into them, and there should be a clear indication of actions that they can perform to help their team

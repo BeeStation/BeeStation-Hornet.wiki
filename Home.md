@@ -14,8 +14,6 @@ The github wiki will be used primarilly for moderated pages such as the guidelin
 
 [[Code-Standards]] - The full set of code standards that will be enforced on our code by maintainers.
 
-[[Porting-from-TG---Breaking-Changes]] - A checklist of things to (definitely) check when doing ports.
-
 ### Design
 
 [[Overall-Design-Direction]] - A document outlining our ideal state of design that features should be bringing us towards.

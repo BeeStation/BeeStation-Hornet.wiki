@@ -18,7 +18,7 @@ The github wiki will be used primarilly for moderated pages such as the guidelin
 
 ### Design
 
-[[Design-Goals]] - A document outlining our ideal state of design that features should be bringing us towards.
+[[Overall-Design-Direction]] - A document outlining our ideal state of design that features should be bringing us towards.
 
 ## Guides
 

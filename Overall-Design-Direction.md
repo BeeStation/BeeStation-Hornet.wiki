@@ -31,6 +31,8 @@ As a whole, feature design should encourage roleplay and create interesting stor
 
 5. Features that are strictly references to other games are disliked. Taking inspiration from other sources is fine, but there should be some work to make it fit within the SS13 universe and gameplay style.
 
+# Design Rules
+
 6. Content that may widely be considered offensive to a reasonable person is not allowed.
 
 7. Any content added to the repository must follow the discord and game-server rules. The rules should be applied more strictly to the repo, and anything that could be considered to be in a 'grey area' should not be allowed (Names that would be fine if someone called themselves it, but are likely to cause accidental rule violations in certain circumstances should not be default names).

@@ -2,7 +2,7 @@ Note that this is subject to constant change, it is very hard to state why somet
 
 Proposed changes may be provided for some options, however alternatives are available and discussion about them is always open in either discord for ideation and github discussions for full-scale design documents. Changes that are close to the proposed changes are likely to be accepted and prioritised as PRs.
 
-**Any new content added to the game should generally follow these rules.**
+**Any new content added to the game should attempt to follow the ideas outlined by these guidelines in order to be accepted and any large changes should be communicated with maintainers before coding even begins.**
 
 # What is the game?
 

@@ -1,9 +1,8 @@
-Note that this is subject to constant change, it is very hard to state why something works or why something doesn't work, so some things in here may be not fully completed. If you disagree with something or want to bring it up to further discussion, feel free to bring it up on discord. Every PR will be looked at on a case-by-case basis and **these are not rules or requirements, simply guidelines**.
+Note that this is subject to constant change, it is very hard to state why something works or why something doesn't work, so some things in here may be not fully completed. If you disagree with something or want to bring it up to further discussion, feel free to bring it up on discord. Every PR will be looked at on a case-by-case basis.
 
 Proposed changes may be provided for some options, however alternatives are available and discussion about them is always open in either discord for ideation and github discussions for full-scale design documents. Changes that are close to the proposed changes are likely to be accepted and prioritised as PRs.
 
-**Any new content added to the game should attempt to follow the ideas outlined by these guidelines in order to be accepted and any large changes should be communicated with maintainers before coding even begins.**
-
+The general design direction section is simply a basis to provide an understanding for how we want the game to look and feel, the design rulings are specific rules that must be adherered to in order for a PR to be considered. If you wish to go against the design rulings, then discuss it with the head-developer on discord.
 # What is the game?
 
 SS13 is not a typical game where players are given a goal to complete and must work towards it, the only objective specified is to survive with players making their own goals throughout a round.
@@ -11,41 +10,73 @@ SS13 functions more like a story engine rather than a game, making interesting e
 
 There should be a main storyline, the actions and decisions of players should influence this story and the storyline should influence the players.
 
-# Project Overview
+**Interactions are the core of what makes SS13 so unique and interesting. 2 rounds will never be the same since while a player can control their own actions, their experience is also affected by the actions of other players. This is very important to remember and consider!**
+# General Design Direction
 
 As a whole, feature design should encourage roleplay and create interesting stories as oppossed to a competetively viable environment where skill is more important than character.
 
-1. Job roles should never encourage staying in a single room for extended periods of time. Any job should have the need to leave their department every once in a while.
+- Job roles should never encourage staying in a single room for extended periods of time. Any job should have the need to leave their department every once in a while.
 	- In order to create engaging and meaningful interactions a few things generally help:
 		- Variety (Requiring the same thing constantly can become tedious)
 		- A reasonable level of demand (Botany unstable mutagen was so high that chemists would have to be making it constantly)
 		- Taking a long time to get something you need often promotes people to just do it themselves, anything that takes a long time may work better as an upgrade/higher level with a basic resource allowing functionality but at a less effective rate.
 
-2. Threats and antagonists should take a significant amount of time and effort to deal with. On the flip side, threats and antagonists should have a hard time dealing with the people trying to stop them. Anything that results in instant wins in combat should be heavilly discouraged. Both antagonists and security should have a hard time dealing with each other and one side should not be significantly more powerful than the other (Maintain the balance).
+- Threats and antagonists should take a significant amount of time and effort to deal with. On the flip side, threats and antagonists should have a hard time dealing with the people trying to stop them. Anything that results in instant wins in combat should be heavilly discouraged. Both antagonists and security should have a hard time dealing with each other and one side should not be significantly more powerful than the other (Maintain the balance).
 
-3. The station should be aware that a threat exists, but should have to work in order to uncover what/who that threat is related to.
+- The station should be aware that a threat exists, but should have to work in order to uncover what/who that threat is related to.
 
-4. The goals of the players should always be one that encourages the things stated above and below. Player goals should never be narrow and have a single path to completion, resulting in meta strategies. Instead they should be obscure or subject to change as things happen.
+- The goals of the players should always be one that encourages the things stated above and below. Player goals should never be narrow and have a single path to completion, resulting in meta strategies. Instead they should be obscure or subject to change as things happen.
 
-*The current traitor kill objectives are very bad. They give no room for roleplay and have a super strict success condition. Make sure the person is dead at the end of the round. This encourages meta strategies which are often more boring for both players, as well as limiting the amount of roleplay that can be done since it is impossible to talk your way out of someone killing you.*
+- Features that are strictly references to other games are disliked. Taking inspiration from other sources is fine, but there should be some work to make it fit within the SS13 universe and gameplay style.
 
-5. Features that are strictly references to other games are disliked. Taking inspiration from other sources is fine, but there should be some work to make it fit within the SS13 universe and gameplay style.
+- **Non-antagonists interacting with systems should lead to drama.** Consider the risk and reward of the things that you are adding. Is there a risky way to do something that provides greater rewards? Can non-antagonists create drama from your feature without being banned for self-antag? If the answer to these questions is no, then consider if it is possible to make this new feature interact with the game more.
 
-# Design Rules
+- Antagonists are best when their precense is obvious, but their identity is hard to uncover. If you are creating new antagonists, make sure to play into this. Some other general tips for creating antagonists are:
+	- Consider their objectives carefully; do you need objectives? An antagonist whose mechanics push them to perform antagonistic actions will be far better than an antagonist with OOC-provided objectives. (An example of more diagetic objectives could be changelings requiring the consumption of blood, or flesh, in order to stay alive and keep their powers but as they get more powerful they get hungrier encouraging hunting in maints.)
+		- Open objectives mean that roleplay can change the outcome of the interaction, compared to fixed objectives (assassinate X) which cannot be reasoned with via roleplay.
+	- While balance is important, antagonists that are not very powerful or require a high-skill to play are generally perceived more poorly. Your antagonist needs to have powerful abilities that help them survive and get away, even if these don't make them a monster in combat.
+	- Consider the weaknesses of your antagonist, how obvious is it that someone is using one of these weaknesses.
+	- For conversion antagonists, consider the effects that snowballing will have on your balance. If they get spotted 10 minutes into the round, is it a pointless battle?
+# Design Rulings
 
-6. Content that may widely be considered offensive to a reasonable person is not allowed.
+- Content that may widely be considered offensive to a reasonable person is not allowed.
 
-7. Any content added to the repository must follow the discord and game-server rules. The rules should be applied more strictly to the repo, and anything that could be considered to be in a 'grey area' should not be allowed (Names that would be fine if someone called themselves it, but are likely to cause accidental rule violations in certain circumstances should not be default names).
+- Any content added to the repository must follow the discord and game-server rules. The rules should be applied more strictly to the repo, and anything that could be considered to be in a 'grey area' should not be allowed (Names that would be fine if someone called themselves it, but are likely to cause accidental rule violations in certain circumstances should not be default names).
 
-10. Content that directly references players of the game, or in-game characters created or used by players of the game, will be rejected. (For the sake of freedom, references may be added for particularly influential people/events in a minor way, such as on Centcom, but this is up to the Beestation head's discretion.). You may create new characters for the sake of story, but these shouldn't be references to characters that are played in the game server.
+- Content that directly references players of the game, or in-game characters created or used by players of the game, will be rejected. (For the sake of freedom, references may be added for particularly influential people/events in a minor way, such as on Centcom, but this is up to the Beestation head's discretion.). You may create new characters for the sake of story, but these shouldn't be references to characters that are played in the game server.
+## Maps
 
+- Maps must use the s**upermatter engine as their primary engine** and solars as a backup power generation source. This is because standardising the engines is necessary for when we want to expand engineering into having greater risk/reward.
+## Meta
+
+- Anything that provides **non-cosmetic** impacts **across rounds** is **strictly prohibited**. The game is about what your character is doing on this copy of the universe and not about what the player has been doing for their last 200 hours. A character controlled by someone who is brand new should be in the same situation as a character controlled by a player who has 2000 hours, excluding any IC differences such as job-rank.
+## Jobs
+
+- Jobs must have a mechanical reason to exist. They must have at **least** 1-2 external interactions with other departments or job roles either in the form of dependencies, or another job that depends on them.
+	- In order to avoid 'bad-dependencies' (botany-chemistry relation) consider these things:
+		- Does the dependency involve a choice being made? (Botany only ever need unstable mutagen and nothing else, there are no riskier but more rewarding chemicals that can be made, and no other alternatives available from other departments)
+		- Is the frequency of this interaction reasonable? (I shouldn't need to visit the chemist every 2 minutes to get more unstable mutagen)
+		- Can the job still function at a reduced capacity without the dependency? (It may be much slower or have some limitations without the dependency, but the job should still be able to have some basic function while they wait for it to be completed)
+		- How long will the dependency take to be completed? (If it takes 20 minutes to get something, then most people will end up doing it themselves, espeically if there are no parallel tasks to be completing)
+
+- Job mechanics should be able to be completed without interacting with other departments, although these methods should always be suboptimal compared to working with other departments.
+
+## Rules
+
+- Gameplay mechanics must align with the rules, and should encourage a reasonable player to play in a way that would be following a rule even if they were not aware of said rule.
+	- For example: It is against SOP to build mechs without permission, however mechs are almost never a danger to produce and always an advantage to the crew. DNA locking was removed from mechs to make them more inherently dangerous to have around, and more open to exploitation from antagonists.
+	- Another example: Giving antagonists access to items that can only be used for murderbone, and then having anyone who uses those items getting banned.
+	- Another example: No powergaming rules but then giving players roundstart access to powerful weapons if they open a closet. If players are going to have items that may be considered powergaming, they need to be pushed towards having a roleplay reason to obtain them.
+	- Another example: If you want to push non-antagonists towards being able to commit some minor crimes for their own benefit, then you need to have an IC reason for them to be committing that crime, and a reasonable level of accessibility to be performing that crime. If crewmembers have to do some advanced hacking techniques in order to unlock an intended illegal activity then it may be considered self-antag by the admins and be bwoinked; if it was reasonably accessibile to all people then it won't be.
 # Accessability
 
-8. Controls should be well communicated and easy for new players to understand.
+- Controls should be well communicated and easy for new players to understand.
 
-9. Game mechanics should be able to be figured out in game, either through experimentation or communication (Using the wiki books doesn't count). You should be able to figure out the basics of a job/mechanic in game, and be able to figure out any advanced concepts/interactions via experimentaion.
+- Game mechanics should be able to be figured out in game, either through experimentation or communication (Using the wiki books doesn't count). You should be able to figure out the basics of a job/mechanic in game, and be able to figure out any advanced concepts/interactions via experimentaion.
 
-# Theme Related Stuff
+- Mechanics should never be such that an experienced player is the only person capable of utilising them.
+	- Virology is an example of a job role that encourages saving powerful diseases across multiple rounds; is so complicated and poorly communicated that only an experienced player or coder could understand how to make it work.
+# Theming
 
 > Note that this section is largely TODO and needs a significant amount of discussion and work from anyone with sufficient writing skills.
 
@@ -57,121 +88,3 @@ As a whole, feature design should encourage roleplay and create interesting stor
 - Syndicate factions should only use ballistic weapons and doesn't manufacture energy weapons.
 
 Players should be encouraged to build up stories for their characters, or be provided with some context about their situation in order to allow for roleplaying that situation (Traitors could be provided with a reason for their employment with the syndicate for example).
-
-# Mechanics
-
-## Combat
-
-- Character should be important, player skill should not result in huge power inbalances that can turn the tide of some combat. (An unarmed, high skilled assistant should have trouble defeating a more heavilly armed antagonist played by a lower skilled player).
-
-- Interesting story-building events / roleplay mechanics should be encouraged over raw combat. Tactics involving talking, blackmailing or building interesting characters and events should be more effective than tackling a problem with pure firepower.
-
-*Tactics involving talking and creating interesting events should be more effective than murderboning (Going on a killing spree against security or anyone who opposses you).
-Security should never be fully defeated in a round based on covert antagonists. In a traitor or changeling gamemode, killing every single member of security should be basically impossible.
-On the flip side of this, civillians should be weak against antagonists and be able to be caught in situations where fighting back is futile, forcing them into following on with the scenario playing out.*
-
-# Department Overview
-
-- Job roles should have a combination of basic and advanced mechanics. These basic mechanics should be the core of the job, with the more advanced mechanics existing as an optional addition for players who already know the job well and wish to experiment. Basic parts of the job should be self-explanatory and able to be figured out entirely using in-game means, whereas advanced mechanics should focus more on experimentation and discovery.
-
-## Command
-
-Command should be effective at giving out direct orders and managing their subordinates. Their gameplay should focus on managing the people under them rather than doing tasks themselves.
-If subordinates are not working / ignoring orders, then they should have the capability to fire them from the department.
-
-We should move away from the idea that command jobs are just a regular person at that job, but more effective.
-
-## Science
-
-Responsible for researching the unknown and unlocking better technology for the station. They unlock the upgrades that push the station into the late-game.
-
-Currently science is a set of non-interconnected mechanics which mostly require a single person working on them for a long time with no outside interaction. Many of these features are detrimental to the game (Toxin bombs, xenobiology powergaming). 
-
-**Proposed Changes:**
-A large scale rework is required in my opinion, see [[Anomaly Science Design Document]] for the current proposed rework.
-
-### Exploration
-
-See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Goals#off-station-to-station-relationship)
-
-## Engineering
-
-Responsible for providing power to the station, managing that power network's supply/demand and fixing any damage to the station.
-
-- Should focus on facilitating the better technology for the station.
-- Power should be a resource that the station has to manage. Higher tier machines should use more power and require genuine reasons to upgrade the power grid.
-
-## Service
-
-**Note that I'm not really sure what position service should be in, as they exist mostly as flavour roles.**
-
-Server are basically the roleplay department, which makes it incredibly hard to mechanically encourage roleplay and interaction.
-
-### Botany
-
-As mentioned before, the reliance on chemists for a constant high supply of unstable mutagen created a weak and frustrating interaction rather than one that required meaningful interaction. A better solution would be to have botanists require a variety of chemicals in order to mutate plants, with the chemicals getting more complex for higher tier/better mutations. Some of these chemicals could require chemicals only obtainable from botany, which could also be used for better medicine and general purpose chems, creating a mutually beneficial relationship.
-
-## Cargo
-
-Responsible for managing the station's internal resource network, importing materials into that network and exporting products out from it.
-
-- Other departments should be interacting with cargo for supplies in some capacity.
-- There should be thought behind ordering supplies from cargo, rather than having a task that needs to be completed at the start of the round (get mats becoming choose between which weapons you wish to order for the armoury as an example)
-- Materials should feel valuable and the player should feel like they are consuming materials. (Right now materials go into the ore silo and get converted into some magic state where anyone can use it without feeling like they are consuming any materials)
-
-### Mining
-
-See [Off-Station to Station relationship](https://github.com/BeeStation/BeeStation-Hornet/wiki/Design-Guidelines#off-station-to-station-relationship)
-
-### Economy
-
-- Regular player's money should be able to purchase items reasonably.
-- Department money should also be able to purchase items reasonably.
-- Players should be encouraged to spend money (Potentially via some kind of inflation mechanic)
-
-**Proposed Changes**: 
-- 2 currency system, 1 for departmental budgets and 1 for players
-- Cargo allows for the purchase of department resources.
-- A merchant system allows players to purchase things (Shuttles, personal items, unique gear/equipment etc.) with their obtained credits.
-
-## Medical
-
-Responsible for healing injured players as well as research into biological based enhancements and technologies.
-
-- Players should be encouraged/forced to seek medical treatment rather than do everything themselves for many situations.
-- Combat should be punishing for players, but not outright impossible for players that should engage in combat.
-
-## Security
-
-### Security Personnel
-
-- Security should never be fully wiped out by antagonists entirely
-- Security should never be able to fully defeat the antagonists in their entirity
-
-Security vs Antagonist dynamic should be a long term, difficult battle where both teams struggly to properly fight the other side.
-
-- At the same time, security should be relatively effective enough to be able to overcome basic/unarmed opponents.
-
-### Detective
-
-(Security, detective and antagonists exist in a triad, and should be considered as one)
-
-- The detective should be able to work to uncover information but should never be given the information to instantly solve a case in one go.
-- Continued work should narrow down the space of possible targets.
-- The ability to tamper with evidence should be known to antagonists who may cover their tracks or create distractions.
-- Antagonists should have a hard time/be unable to fully remove all evidence from a crime scene. There should always be a way to eventually get to them with enough effort/work. (Slow down the innevitable)
-
-**Proposed Changes**
-- Remove fingerprints being accessible on the security console by default. Require a fingerprint sample to be collected from suspects.
-- Other ways to gather non-conclusive evidence (Airlock access logs, other machines having logs which can paint a picture of what might have happened (Potentially: Hacking could be easy, but covering your traces from hacking is difficult)).
-
-## Antagonists
-
-(Security, detective and antagonists exist in a triad, and should be considered as one)
-
-- Antagonists exist to drive interactions and create interesting stories within a round. Antagonists should be given objectives that promote this as oppossed to objectives which encourage isolation.
-- Antagonists should typically be a persistent threat and be difficult to quickly defeat and deal with.
-
-# Mapping
-
-- All maps must use the Supermatter as their primary engine.

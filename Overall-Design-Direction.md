@@ -172,6 +172,6 @@ Security vs Antagonist dynamic should be a long term, difficult battle where bot
 - Antagonists exist to drive interactions and create interesting stories within a round. Antagonists should be given objectives that promote this as oppossed to objectives which encourage isolation.
 - Antagonists should typically be a persistent threat and be difficult to quickly defeat and deal with.
 
-# Off-Station to Station Relationship
+# Mapping
 
-Todo
+- All maps must use the Supermatter as their primary engine.

@@ -36,6 +36,8 @@ The following guides have been created by maintainers. If you have created a gui
 
 [Guide to hard-dels](https://hackmd.io/@PowerfulBacon/guide_to_harddels) - A short, informational guide about hard-dels and how to prevent them. It is important that you understand references and hard-dels before making any object references inside byond.
 
+[Guide to signals](https://wiki.beestation13.com/view/Guide_to_signals) - A guide explaining what signals are in SS13 code, and how to use them.
+
 ### Spriting
 
 [Guide to spriting](https://wiki.beestation13.com/view/Guide_to_spriting) - A (somewhat outdated) guide to creating sprites for SS13.

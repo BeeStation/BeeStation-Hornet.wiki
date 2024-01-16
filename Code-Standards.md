@@ -275,13 +275,13 @@ The UpdatePaths Script should be placed in `tools/UpdatePaths/Scripts` and forma
 
 Scripts should preserve varedits wherever possible, by using `{@OLD}` and using `@ANY`/`@UNSET` matching if a var needs to be renamed or removed.
 
-```
+```DM
 /obj/item/old_path : /obj/item/new_path{@OLD}
-/obj/item/old_path_with_varedit{icon_state = @ANY} : /obj/item/new_path_with_varedit{@OLD; icon_state_new = @OLD:icon_state}
+/obj/item/old_varedit{icon_state = @ANY} : /obj/item/new_varedit{@OLD; icon_state_new = @OLD:icon_state}
 ```
 
 To repath subtypes (they are not repathed by default):
-```
+```DM
 /obj/item/old_path/@SUBTYPES : /obj/item/new_path/@SUBTYPES{@OLD}
 ```
 

@@ -265,6 +265,26 @@ This prevents nesting levels from getting deeper then they need to be.
 
 * Primary keys are inherently immutable and you must never do anything to change the primary key of a row or entity. This includes preserving auto increment numbers of rows when copying data to a table in a conversion script. No amount of bitching about gaps in ids or out of order ids will save you from this policy.
 
+### Always create UpdatePaths
+
+Whenever a typepath is changed from one path to another, if the new type is to be replaced with another in maps, you must create an UpdatePaths script. This is important so that WIP maps or other PRs can be easily updated by mappers.
+
+The same applies if a mass-varedit is applied in such a way that it can be done with UpdatePaths.
+
+The UpdatePaths Script should be placed in `tools/UpdatePaths/Scripts` and formatted with the filename: `[PR Number]_[Paths Updated or PR Title].txt`
+
+Scripts should preserve varedits wherever possible, by using `{@OLD}` and using `@ANY`/`@UNSET` matching if a var needs to be renamed or removed.
+
+```
+/obj/item/old_path : /obj/item/new_path{@OLD}
+/obj/item/old_path_with_varedit{icon_state = @ANY} : /obj/item/new_path_with_varedit{@OLD; icon_state_new = @OLD:icon_state}
+```
+
+To repath subtypes (they are not repathed by default):
+```
+/obj/item/old_path/@SUBTYPES : /obj/item/new_path/@SUBTYPES{@OLD}
+```
+
 ### Mapping Standards
 * TGM Format & Map Merge
 	* All new maps submitted to the repo through a pull request must be in TGM format (unless there is a valid reason present to have it in the default BYOND format.) This is done using the [Map Merge](https://wiki.beestation13.com/view/Map_Merger) utility included in the repo to convert the file to TGM format.

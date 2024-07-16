@@ -99,6 +99,24 @@ Hacky code, such as adding specific checks, is highly discouraged and only allow
 
 You can avoid hacky code by using object-oriented methodologies, such as overriding a function (called "procs" in DM) or sectioning code into functions and then overriding them as required.
 
+Bad:
+```
+/mob/living/proc/perform_action()
+  if (istype(src, /mob/living/carbon/human))
+    // human action
+    return
+  // mob action
+```
+
+Good:
+```
+/mob/living/proc/perform_action()
+  // mob action
+
+/mob/living/carbon/human/perform_action()
+  // Human action
+```
+
 ### No duplicated code
 Copying code from one place to another may be suitable for small, short-time projects, but BeeStation is a long-term project and highly discourages this.
 

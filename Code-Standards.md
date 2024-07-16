@@ -100,7 +100,7 @@ Hacky code, such as adding specific checks, is highly discouraged and only allow
 You can avoid hacky code by using object-oriented methodologies, such as overriding a function (called "procs" in DM) or sectioning code into functions and then overriding them as required.
 
 Bad:
-```
+```DM
 /mob/living/proc/perform_action()
   if (istype(src, /mob/living/carbon/human))
     // human action
@@ -109,7 +109,7 @@ Bad:
 ```
 
 Good:
-```
+```DM
 /mob/living/proc/perform_action()
   // mob action
 

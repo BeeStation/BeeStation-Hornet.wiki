@@ -176,6 +176,36 @@ var/list/a = list(
 )
 ```
 
+### Appropriate variable names
+
+Variable names should generally indicate their intended purpose. Do not use single-letter variable names outside of for loops.
+
+Single letter variable names are fine for looping over a list of numbers, but the variable must start with `i` and increment forward as you progress deeper (`i`, `j`, `k`, ...), or they should be named as x,y,z for the case of coordniates.
+
+Using standardised variable names (H for human, A for atom, L for living, C for carbon) is acceptable only inside of for loops where the body of the loop is very short (however, using a good variable name is preferred). For important code or any loop with significant length, use a full variable name. Use of letters outside of what is standardly accepted is never allowed (A and B for humans to differentiate).
+
+**Good:**
+```
+var/mob/living/carbon/human/target
+var/mob/living/carbon/human/linked
+var/obj/source
+for (var/mob/affected in registered_targets) ...
+for (var/i in 1 to 10) ...
+for (var/x in 1 to world.maxx)
+```
+
+**Acceptable:**
+```
+for (var/mob/living/carbon/human/H in GLOB.humans)
+  bind(H)
+```
+
+**Bad:**
+```
+proc/do_something(A, B)
+var/mob/living/carbon/human/O
+```
+
 ### No huge files
 
 Avoid huge files with a ton of different behaviours in them. Large files are difficult to read and make modification/refactoring harder.

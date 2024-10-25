@@ -17,7 +17,7 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 * **Favor Active Over Passive Abilities**: Passive boosts (e.g., flat armor increases) often feel less engaging and fair than abilities players actively use. Active abilities also allow opponents to anticipate actions, making them feel more balanced.
 
-* **Avoid Hard Counters**: Instant-win items or absolute defenses often make items situational and limit their use. Hard counters can be fun if balanced but are usually best avoided.
+* **Avoid Hard Counters**: Instant-win items or absolute defenses often make items situational and limit their use. Hard counters can be fun if well communicated but need to be considered carefully.
 
 * **Communicate Clearly**: Losing feels unfair if players don’t know why. Make outcomes and counter-effects clear to help players understand what happened.
 

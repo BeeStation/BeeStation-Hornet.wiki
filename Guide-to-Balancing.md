@@ -36,6 +36,6 @@ Balancing requires weighing goals against potential downsides.
 * Removing convenient features can help balance but may also frustrate players.
 * Some elements may need to be removed entirely, but consider cuts carefully to maximize benefits without excessive losses.
 * Preserve power where it adds fun. A feature too closely balanced with its counter may lose its unique appeal or restrict players’ strategic options.
-* Test mechanics actively and discuss changes with others. Balance affects both users and opponents.
+* Use the mechanic you are balancing and discuss changes with others. Balance affects both users and opponents.
 * Communicate your goals and accept trade-offs transparently to avoid misunderstandings.
 * Avoid setups where players are too easily stopped, as they’ll disengage. Mechanics should encourage players to create interesting scenarios.

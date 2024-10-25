@@ -19,7 +19,7 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 * **Avoid Hard Counters**: Instant-win items or absolute defenses often make items situational and limit their use. Hard counters can be fun if well communicated but need to be considered carefully.
 
-* **Communicate Clearly**: Losing feels unfair if players don’t know why. Make outcomes and counter-effects clear to help players understand what happened.
+* **Communicate Clearly**: Losing feels unfair if players don’t know why. Make outcomes and counter-effects clear to help players understand what happened. This doesn't mean that you have to tell them everything, but after you have already lost you should be able to know what happened.
 
 * **Use Randomness Wisely**: Consistent mechanics aid strategy. While randomness can add excitement or close skill gaps, it should be used thoughtfully.
 

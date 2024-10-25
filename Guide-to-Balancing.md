@@ -27,6 +27,8 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 * **Encourage Fun Scenarios**: Mechanics should add to the story and create enjoyable interactions. Elements involving many players should be more impactful to promote fun, emergent gameplay.
 
+* **Fair and fun should be powerful**: Mechanics that are both fair, and fun to play with/against should be powerful. Mechanics that are unfair or boring should generally be weaker.
+
 These are guidelines, not strict rules—deviate as needed to enhance gameplay.
 
 ## Balancing Considerations

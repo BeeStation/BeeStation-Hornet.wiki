@@ -21,7 +21,7 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 * **Communicate Clearly**: Losing feels unfair if players don’t know why. Make outcomes and counter-effects clear to help players understand what happened. This doesn't mean that you have to tell them everything, but after you have already lost you should be able to know what happened.
 
-* **Use Randomness Wisely**: Consistent mechanics aid strategy, while randomness can diversify rounds and close skill gaps.
+* **Use Randomness Wisely**: Consistent mechanics aid strategy and planning, while randomness can diversify rounds and close skill gaps.
 
 * **Consider New Players**: Designing with new players in mind often improves the experience for everyone. Helping players feel in control enhances overall satisfaction.
 

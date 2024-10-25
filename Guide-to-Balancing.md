@@ -29,6 +29,8 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 * **Fair and fun should be powerful**: Mechanics that are both fair, and fun to play with/against should be powerful. Mechanics that are unfair or boring should generally be weaker.
 
+* **Consider the rules**: Rules and mechanics exist in a synergy. You should never include administrative enforcement as part of your design process, except for stopping players with malicious intent.
+
 These are guidelines, not strict rules—deviate as needed to enhance gameplay.
 
 ## Balancing Considerations

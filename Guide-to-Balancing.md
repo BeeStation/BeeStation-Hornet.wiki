@@ -41,3 +41,4 @@ Balancing requires weighing goals against potential downsides.
 * Use the mechanic you are balancing and discuss changes with others. Balance affects both users and opponents.
 * Communicate your goals and accept trade-offs transparently to avoid misunderstandings.
 * Avoid setups where players are too easily stopped, as they’ll disengage. Mechanics should encourage players to create interesting scenarios.
+* An item may be mundane in the hands of a crew member, but hold great value towards an antagonist who needs to steal it. Use this idea to create synergies between valuable items and the rules.

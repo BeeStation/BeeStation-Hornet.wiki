@@ -29,7 +29,7 @@ Don't be afraid to deviate from these ideas, they aren't rules and shouldn't be 
 Balancing is often a balancing act in of itself. You are trying to achieve a goal, but you need to also consider the consequences.
 
 * Removing something that exists for convenience may achieve your goal, but it may just be frustrating for players to deal with.
-* Sometimes things can't be improved and need to be removed. Remember that we can't remove everything, so the content in this category being removed needs to be carefully considered so that we achieve the biggest gains without losing too much.
+* Sometimes, things can't be improved and need to be removed. However, since we can’t remove everything, we need to carefully consider which content to cut to make the biggest gains without losing too much.
 * Know when to keep things powerful. Often by making the power-dynamics of certain things perfect, you remove the fun elements of it. A traitor that only has items that put them on par with security will never be able to do anything fun, and removing an item that could be obtained by the crew closes off a lot of ghetto strategies that antagonists can utilise.
 * Always play with the mechanics that you are balancing and discuss your balance changes with other people. You aren't just balancing for the opponent, but the user too.
 * Be very clear with explaining your goals to other people, and the consequences of your changes that you are willing to live with. Nobody gains anything when you have a hidden personal goal.

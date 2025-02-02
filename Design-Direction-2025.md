@@ -8,7 +8,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 # Development Directives
 
-## Every single antagonist should be a dominant force in the round
+## All antagonists should be a dominant force in the round
 
 Many rounds follow a pattern of 60-90 minutes of almost nothing occuring, until suddenly everything kicks off at once. Antagonists have become relatively incapable of causing drama on the station which is creating uninteresting rounds that drives players away.
 

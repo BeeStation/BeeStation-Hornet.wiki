@@ -1,4 +1,4 @@
-This page is updated and needs revising.
+**This page is outdated and we have moved towards focused development directives. This document exists to serve as a guide to players new to the design of Space Station 13.**
 
 Note that this is subject to constant change, it is very hard to state why something works or why something doesn't work, so some things in here may be not fully completed. If you disagree with something or want to bring it up to further discussion, feel free to bring it up on discord. Every PR will be looked at on a case-by-case basis.
 

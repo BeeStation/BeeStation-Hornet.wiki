@@ -8,6 +8,8 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 # Development Directives
 
+The current high-level development goals for the codebase are listed below. These are tasks that the head-developer considers to be milestones to achieve.
+
 ## All antagonists should be a dominant force in the round
 
 * Many rounds have long periods (60-90 minutes) of inactivity before sudden action.

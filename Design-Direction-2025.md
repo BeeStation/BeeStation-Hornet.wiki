@@ -16,3 +16,15 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Detection should not be a game-over point for any antagonists; it should be part of being an antagonist.
 * Dynamic mode will adjust antagonist count to balance more powerful antagonists.
 * Expected outcome: Fewer antagonist rounds, but more engaging ones.
+
+## Unify off-station activities
+
+* Create a unified exploration/mining system that smooths over some of the flaws with the previous system.
+* The current working draft can be located at https://wiki.beestation13.com/view/User:Powerfulbacon/unified_exploration_and_mining
+
+## Swing Combat
+
+* Introduce swing combat and rework melee combat to have secondary 'heavy' attacks on certain weapons.
+* Introduce weapon attack cooldowns per-weapon rather than per-click.
+* Make attack cooldowns per-weapon, so that clicks are not dropped while on cooldown.
+* Work out a way to make hit combat work against both players and structures (precise attack on left, swing on right?)

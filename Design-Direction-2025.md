@@ -30,3 +30,8 @@ The current high-level development goals for the codebase are listed below. Thes
 * Introduce weapon attack cooldowns per-weapon rather than per-click.
 * Make attack cooldowns per-weapon, so that clicks are not dropped while on cooldown.
 * Work out a way to make hit combat work against both players and structures (precise attack on left, swing on right?)
+
+## No boring rounds
+
+* I don't want to be standing around twidling my thumbs for 30 minutes as any job.
+* I shouldn't need 40 players to be online for something fun to happen.

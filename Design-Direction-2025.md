@@ -6,9 +6,7 @@ This document is intended to discuss the most important issues that I believe fa
 
 This document is to be reviewed in 2026 and will be expanded as new ones come to mind.
 
-# Development Directives
-
-The current high-level development goals for the codebase are listed below. These are tasks that the head-developer considers to be milestones to achieve.
+# Important Design Principles
 
 ## All antagonists should be a dominant force in the round
 
@@ -18,6 +16,22 @@ The current high-level development goals for the codebase are listed below. Thes
 * Detection should not be a game-over point for any antagonists; it should be part of being an antagonist.
 * Dynamic mode will adjust antagonist count to balance more powerful antagonists.
 * Expected outcome: Fewer antagonist rounds, but more engaging ones.
+
+## Embrance Chaos
+
+* There should be no way to perfect a system, the game thrives when there is an emergency on the station.
+* Systems should not be designed in such a way that only an antagonist can cause problems.
+* Prefer increasing the risk along with the reward, rather than methods that have a single, avoidable failure mode.
+
+## Multi-layered Interactions
+
+* The game is best when it is driven by the actions of the players.
+* Allow player choices to have wide-reaching and secondary consequences.
+* Allow systems to interact with other systems.
+
+# Development Milestones
+
+The current high-level development goals for the codebase are listed below. These are tasks that the head-developer considers to be milestones to achieve.
 
 ## Unify off-station activities
 
@@ -30,8 +44,3 @@ The current high-level development goals for the codebase are listed below. Thes
 * Introduce weapon attack cooldowns per-weapon rather than per-click.
 * Make attack cooldowns per-weapon, so that clicks are not dropped while on cooldown.
 * Work out a way to make hit combat work against both players and structures (precise attack on left, swing on right?)
-
-## No boring rounds
-
-* I don't want to be standing around twidling my thumbs for 30 minutes as any job.
-* I shouldn't need 40 players to be online for something fun to happen.

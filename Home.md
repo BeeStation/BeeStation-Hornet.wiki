@@ -1,22 +1,14 @@
 ![image](https://wiki.beestation13.com/w/images/f/f6/BeestationBanner.png)
 
-
 Welcome to the BeeStation-Hornet developer wiki!
+
 Here you will find some information about important developer information such as coding standards.
 
 It is recommended you get to know these guidelines before contributing, as they will be enforced by maintainers.
 
 The github wiki will be used primarilly for moderated pages such as the guidelines. See the guides section and the [official wiki](https://wiki.beestation13.com) for useful guides and tips regarding development
 
-## Contents
-
-### Coding
-
-[[Code-Standards]] - The full set of code standards that will be enforced on our code by maintainers.
-
-### Design
-
-[[Overall-Design-Direction]] - A document outlining our ideal state of design that features should be bringing us towards.
+Navigate the internal wiki by using the side-bar.
 
 ## Guides
 

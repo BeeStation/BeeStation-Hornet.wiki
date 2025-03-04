@@ -6,7 +6,7 @@ Balancing isn’t about making everything equal or eliminating all overpowered i
 
 The following elements typically feel unfair or unfun:
 * Facing unexpected defeats with no warning
-* Being forced into unwinnable situations
+* Being forced into unpredictable unwinnable situations (if you choose to fight someone who is clearly more powerful than you; that's still on you)
 * Being completely unable to act
 
 These often make gameplay feel frustrating, though some mechanics may include these elements without necessarily feeling unfair.

@@ -18,15 +18,6 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Players should be encouraged to contribute to the story.
 * Players should be deeply affected by the story.
 
-## All antagonists should be a dominant force in the round
-
-* Many rounds have long periods (60-90 minutes) of inactivity before sudden action.
-* Antagonists struggle to create drama, leading to dull rounds that drive players away.
-* Goal: Make individual antagonists stronger—not necessarily murderbone capable, but significant threats to crew and security.
-* Detection should not be a game-over point for any antagonists; it should be part of being an antagonist.
-* Dynamic mode will adjust antagonist count to balance more powerful antagonists.
-* Expected outcome: Fewer antagonist rounds, but more engaging ones.
-
 ## Risk, Reward And Consequences
 
 * There should be no way to perfect a system, the game thrives when there is an emergency on the station.

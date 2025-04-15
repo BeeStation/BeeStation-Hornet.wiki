@@ -17,6 +17,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Every story should have drama, antagonists and protagonsists.
 * Players should be encouraged to contribute to the story.
 * Players should be deeply affected by the story.
+* Prioritise freedom to engage and naturally progress the story over assigned roles that force players to play a certain part.
 
 ## Risk, Reward And Consequences
 
@@ -33,4 +34,9 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 ## Character over Player
 
-* The game is a roleplaying game, with deep 
+* The game is a roleplaying game, with deep focus on characters.
+* Elements of player skill should be de-prioritised in favour of elements of character skill.
+* Player skill should play a minor part compared to the situation and attributes of your character.
+* The player should be able to create a character which has attributes based on personality traits they want to express.
+* These attributes should affect their playstyle mechanically.
+* Prioritise weaker characters that struggle in combat over rules that prohibit combat.

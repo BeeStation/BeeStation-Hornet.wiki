@@ -17,7 +17,6 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Every story should have drama, antagonists and protagonsists.
 * Players should be encouraged to contribute to the story.
 * Players should be deeply affected by the story.
-* Prioritise freedom to engage and naturally progress the story over assigned roles that force players to play a certain part.
 
 ## Risk, Reward And Consequences
 

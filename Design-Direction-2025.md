@@ -30,3 +30,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Allow player choices to have wide-reaching and secondary consequences.
 * Allow systems to interact with other systems.
 * Every player should be able to have an impact on the station, and the round as a whole
+
+## Character over Player
+
+* The game is a roleplaying game, with deep 

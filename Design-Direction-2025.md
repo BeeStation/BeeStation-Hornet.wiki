@@ -8,6 +8,15 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 # Design Pillar Draft
 
+## Tell a story
+
+* Every round is a story.
+* Every player is a character in that story.
+* Every story should follow a dramatic curve.
+* Every story should have challenges and hardships.
+* Every story should have drama, antagonists and protagonsists.
+* Players should be free to play their part in the story.
+
 ## All antagonists should be a dominant force in the round
 
 * Many rounds have long periods (60-90 minutes) of inactivity before sudden action.
@@ -17,14 +26,15 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Dynamic mode will adjust antagonist count to balance more powerful antagonists.
 * Expected outcome: Fewer antagonist rounds, but more engaging ones.
 
-## ~~Embrance Chaos~~ No guaranteed victories & embrance consequences
+## Risk, Reward And Consequences
 
 * There should be no way to perfect a system, the game thrives when there is an emergency on the station.
 * Systems should not be designed in such a way that only an antagonist can cause problems.
 * Prefer increasing the risk along with the reward, rather than methods that have a single, avoidable failure mode.
 
-## Multi-layered Interactions
+## Deep Player Interactions
 
 * The game is best when it is driven by the actions of the players.
 * Allow player choices to have wide-reaching and secondary consequences.
 * Allow systems to interact with other systems.
+* Every player should be able to have an impact on the station, and the round as a whole

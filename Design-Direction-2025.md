@@ -17,7 +17,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Dynamic mode will adjust antagonist count to balance more powerful antagonists.
 * Expected outcome: Fewer antagonist rounds, but more engaging ones.
 
-## ~~Embrance Chaos~~ Embrance Consequences
+## ~~Embrance Chaos~~ No guaranteed victories & embrance consequences
 
 * There should be no way to perfect a system, the game thrives when there is an emergency on the station.
 * Systems should not be designed in such a way that only an antagonist can cause problems.

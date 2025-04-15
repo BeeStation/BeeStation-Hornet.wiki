@@ -15,7 +15,8 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Every story should follow a dramatic curve.
 * Every story should have challenges and hardships.
 * Every story should have drama, antagonists and protagonsists.
-* Players should be free to play their part in the story.
+* Players should be encouraged to contribute to the story.
+* Players should be deeply affected by the story.
 
 ## All antagonists should be a dominant force in the round
 

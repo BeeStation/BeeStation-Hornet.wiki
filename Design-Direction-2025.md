@@ -39,3 +39,11 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * The player should be able to create a character which has attributes based on personality traits they want to express.
 * These attributes should affect their playstyle mechanically.
 * Prioritise weaker characters that struggle in combat over rules that prohibit combat.
+
+# Non-Design Requirements
+
+These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.
+
+* Mechanics should be well communicated to players in game, so that they can play it without requiring external resources.
+* Unless it is in the pursuit of a design pillar, effects impacting a player should be communicated so that they have some idea of what is happening.
+* The control scheme should aim to be simple and highly usable, without unnecessary additional key-presses to perform trivial actions.

@@ -17,7 +17,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * Every story should have drama, antagonists and protagonsists.
 * Players should be encouraged to contribute to the story.
 * Players should be deeply affected by the story.
-* Prefer implicit encouragement (open conditions) over explicit encouragement (pass/fail conditions). Implicit encouragement opens the door for greater roleplay opportunities as there are multiple ways for players to overcome a dillema.
+* Prefer encouraging players to interact with the story via approaches which generate a wide range of possible resolutions for the characters involved.
 * Mechanics that aim to impact the story should avoid being easilly ignorable, and should aim to prevent other players from easily ignoring them.
 
 ## Risk, Reward And Consequences

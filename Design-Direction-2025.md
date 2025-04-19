@@ -40,7 +40,7 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 * These attributes should affect their playstyle mechanically.
 * Prioritise weaker characters that struggle in combat over rules that prohibit combat.
 
-# Non-Design Requirements
+# User Experience Requirements
 
 These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.
 

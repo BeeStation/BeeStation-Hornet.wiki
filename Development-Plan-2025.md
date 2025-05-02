@@ -78,4 +78,5 @@ Focus on forced roleplay in a free sandbox environment, with interactions that a
 - Interest is controlled primarilly by the antagonist vs security dynamic, with station being non-combatant roles.
 - No meaningful lore.
 - Objectives do not require killing and can be inconsequential.
+- Antagonists are not expected to interact with the crew.
 - Players are expected to make their own fun through setting up shops or doing other gimmicks.

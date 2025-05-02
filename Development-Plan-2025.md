@@ -17,16 +17,12 @@ This list is not exhaustive and will be updated as the plan develops.
 
 ## Direction Decisions:
 
-To establish a solid direction, here are a list of things where priority should be given to either the left or the right element.
-
-- Player Skills vs Character Skills
-- One character per round vs Multiple characters per round
-- Respawns vs Revival
-- Away Locations vs Station-Bound
-- Forced antagonists vs Character preferences for allegiance
-- Antagonist freedom to access items vs Antagonists needing to put in planning and effort to form plans
-- Admin rules vs Mechanical restrictions
-- Characters being important for their jobs vs The freedom to take over someone's job if someone is unwilling to theirs
-- Antagonists existing for the purpose of creating conflict and roleplay vs Antagonists existing for the purpose of making rounds fun and providing action
-- Station neutrality vs Forced Nanotrasen alignment
-- Crew neutrality vs Forced station alignment
+Key Questions:
+- How should we treat character skills vs the player's skills. How important should items be vs the character's skills, if an assistant picks up a gunn should they be as strong as a security officer?
+- Should players expect to have rounds where they lose their character and are forced to play as another character? Should players always be able to respawn as their character no matter what?
+- How should away locations be treated, who should be allowed to go to away locations (if anyone), what should they be and how should they interact with the station?
+- Should antagonists be defined strictly by an antagonist system, or should antagonists be defined by roleplay and character preferences?
+- Should antagonists have quick access to any item for the sake of allowing gimmicks, or should antagonists have to put in significant work to get items to further their goals which could result in them getting caught earlier but creating more interesting build-ups?
+- How should antagonist objectives be treated? Should they have any objectives, should their objectives be open, or should they be defined by redtext/greentext?
+- Should the station be neutral or forced to align with Nanotrasen?
+- Should the non-antagonist crew be neutral or forced to align with the station?

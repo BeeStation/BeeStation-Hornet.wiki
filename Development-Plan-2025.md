@@ -8,3 +8,7 @@ This list is not exhaustive and will be updated as the plan develops.
 |Draft at least 4 key design pillars based on prior discussions.|May/June|Maintainers|
 |Finalize and publish key design pillars. These will serve as a development authority and will be immutable and enforced on PRs.|June|Maintainers|
 |Draft a set of major, but implementable, changes for the server following these design directions. These will generally be kept as not overly specific for design documentation, so contributors remain free to provide implementation details.|July|Maintainers/Contributors?|
+
+## Key Questions:
+
+- How can we make sure that our direction aligns with what players want, especially if players generally desire contradictory things (wanting a roleplaying environment, while wanting to maintain a full, restrictionless sandbox)?

@@ -2,7 +2,7 @@ This lists the current plans for Beestation development in 2025.
 
 This list is not exhaustive and will be updated as the plan develops.
 
-|Milestone|Delivery Date|Involved|
+|Milestone|Deadline|Involved|
 |-|-|-|
 |Initial meetings & discussions at the head level to get an understanding of the desired design direction for the server. Ensure that vague terms such as roleplay are well-defined.|May|Head Staff|
 |Draft at least 4 key design pillars based on prior discussions.|May/June|Maintainers|

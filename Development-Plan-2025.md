@@ -12,3 +12,5 @@ This list is not exhaustive and will be updated as the plan develops.
 ## Key Questions:
 
 - How can we make sure that our direction aligns with what players want, especially if players generally desire contradictory things (wanting a roleplaying environment, while wanting to maintain a full, restrictionless sandbox)?
+- How can we determine what players want?
+- How do we deal with changes that may be painful but ultimately take a step towards the design goals?

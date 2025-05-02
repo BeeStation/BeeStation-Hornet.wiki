@@ -28,4 +28,4 @@ Key Questions:
 - Should the non-antagonist crew be neutral or forced to align with the station?
 - Should rounds end in a climactic end to the story, or should the crew transfer out of the station with no significant issues or barriers.
 - What should be the most climactic event for players in a round, when should that happen?
-- Should players be encouraged/forced to act as their role, should spiders, for example, be forced to be territorial, hostile and uncooperative with the station even if another player tries to talk to them?
+- Should players be encouraged/forced to act as their role, should spiders, for example, be forced to be territorial, hostile and, uncooperative with the station even if another player tries to talk to them?

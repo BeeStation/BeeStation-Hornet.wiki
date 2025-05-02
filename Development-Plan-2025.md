@@ -18,7 +18,7 @@ This list is not exhaustive and will be updated as the plan develops.
 ## Direction Decisions:
 
 Key Questions:
-- How should we treat character skills vs the player's skills. How important should items be vs the character's skills, if an assistant picks up a gunn should they be as strong as a security officer?
+- How should we treat character skills vs the player's skills. How important should items be vs the character's skills, if an assistant picks up a gun should they be as strong as a security officer?
 - Should players expect to have rounds where they lose their character and are forced to play as another character? Should players always be able to respawn as their character no matter what?
 - How should away locations be treated, who should be allowed to go to away locations (if anyone), what should they be and how should they interact with the station?
 - Should antagonists be defined strictly by an antagonist system, or should antagonists be defined by roleplay and character preferences?
@@ -26,3 +26,5 @@ Key Questions:
 - How should antagonist objectives be treated? Should they have any objectives, should their objectives be open, or should they be defined by redtext/greentext?
 - Should the station be neutral or forced to align with Nanotrasen?
 - Should the non-antagonist crew be neutral or forced to align with the station?
+- Should rounds end in a climactic end to the story, or should the crew transfer out of the station with no significant issues or barriers.
+- What should be the most climactic event for players in a round, when should that happen?

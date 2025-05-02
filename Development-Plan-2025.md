@@ -14,6 +14,7 @@ This list is not exhaustive and will be updated as the plan develops.
 - How can we make sure that our direction aligns with what players want, especially if players generally desire contradictory things (wanting a roleplaying environment, while wanting to maintain a full, restrictionless sandbox)?
 - How can we determine what players want?
 - How do we deal with changes that may be painful but ultimately take a step towards the design goals?
+- What should be done with PRs that violate the pillars, how strict should we be?
 
 ## Direction Decisions:
 
@@ -29,3 +30,49 @@ Key Questions:
 - Should rounds end in a climactic end to the story, or should the crew transfer out of the station with no significant issues or barriers.
 - What should be the most climactic event for players in a round, when should that happen?
 - Should players be encouraged/forced to act as their role, should spiders, for example, be forced to be territorial, hostile and, uncooperative with the station even if another player tries to talk to them?
+
+## Directions
+
+**Action**
+
+Defined by action, chaos and the freedom to have fun:
+- Loose powergaming roles.
+- Less roleplay requirements.
+- Full sandbox, no restrictions.
+- Primarilly focused on player skill and items.
+- Rules exist to stop players from making the game unfun for other people.
+- Focus on new content and various buffs, without worrying to deeply on the impact it will have on the game.
+- Greentext/Redtext objectives.
+- Always have options to respawn, no round removal.
+- Sudden appearance of antagonist ghost role events.
+- Everyone is capable of doing any job/action.
+- Interest is controlled primarilly by the antagonist vs security/station dynamic.
+- No meaningful lore.
+
+**Story**
+
+While not lacking action, story is defined by storybeats, drama and the characters as they progress through their journey in space.
+- Prioritise character mechanics such as skills.
+- Certain actions are restricted to specific jobs, characters are important.
+- More restrictions on what players can do and be.
+- Full freedom to have any outcome when interacting with players, no yes/no objectives.
+- More freedom to create your character.
+- Antagonist actions are slower but build up to impactful events.
+- Harsh medical systems, including death mechanics.
+- More interaction from characters in the wider universe.
+- No sudden and unexplained major events/threats, everything builds up.
+- Players are more free to perform antagonist actions without defined antagonist roles.
+- Lore is important and impacts features in the game and the design of your characters.
+
+**Gimmick**
+
+Focus on forced roleplay in a free sandbox environment, with interactions that are inconsequential, primarilly around talking.
+- Strict rules governing roleplay.
+- Strict powergaming rules.
+- No requirement to be hostile as an antagonist.
+- Everyone is capable of doing any job/action.
+- Primarilly focused on player skill and items.
+- Prevent round removal, let players keep a single character.
+- Interest is controlled primarilly by the antagonist vs security dynamic, with station being non-combatant roles.
+- No meaningful lore.
+- Objectives do not require killing and can be inconsequential.

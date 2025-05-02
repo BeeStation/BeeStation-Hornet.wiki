@@ -48,6 +48,7 @@ Defined by action, chaos and the freedom to have fun:
 - Everyone is capable of doing any job/action.
 - Interest is controlled primarilly by the antagonist vs security/station dynamic.
 - No meaningful lore.
+- Players are expected to have fun with the mechanics and to take part in combat regardless of their role.
 
 **Story**
 
@@ -63,6 +64,7 @@ While not lacking action, story is defined by storybeats, drama and the characte
 - No sudden and unexplained major events/threats, everything builds up.
 - Players are more free to perform antagonist actions without defined antagonist roles.
 - Lore is important and impacts features in the game and the design of your characters.
+- Players are expected to create interesting stories, with every round designed as if it could be the basis for a sci-fi drama.
 
 **Gimmick**
 
@@ -76,3 +78,4 @@ Focus on forced roleplay in a free sandbox environment, with interactions that a
 - Interest is controlled primarilly by the antagonist vs security dynamic, with station being non-combatant roles.
 - No meaningful lore.
 - Objectives do not require killing and can be inconsequential.
+- Players are expected to make their own fun through setting up shops or doing other gimmicks.

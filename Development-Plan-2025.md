@@ -9,6 +9,14 @@ This list is not exhaustive and will be updated as the plan develops.
 |Finalize and publish key design pillars. These will serve as a development authority and will be immutable and enforced on PRs.|June|Maintainers|
 |Draft a set of major, but implementable, changes for the server following these design directions. These will avoid being too specific so that contributors remain free to work on the implementation details themselves.|July|Maintainers/Contributors?|
 
+## Preface:
+
+We often face issues in development with constantly changing directions, and many different developers attempting to create a different experience. The current server direction is 'roleplay', however this needs refinement as over time we have shifted from a distinct 'chaotic roleplay' server into a server with an ambiguous identity. The purpose of this plan is to establish a more specific development direction for the server, so that we can better decide what features and content we want going forward. This will inform decisions on:
+- Design pillars
+- New features
+- PR acceptance
+- Advice given to contributors planning new content
+
 ## Key Questions:
 
 - How can we make sure that our direction aligns with what players want, especially if players generally desire contradictory things (wanting a roleplaying environment, while wanting to maintain a full, restrictionless sandbox)?
@@ -80,3 +88,8 @@ Focus on forced roleplay in a free sandbox environment, with interactions that a
 - Objectives do not require killing and can be inconsequential.
 - Antagonists are not expected to interact with the crew.
 - Players are expected to make their own fun through setting up shops or doing other gimmicks.
+
+## Meeting Minutes
+
+### Meeting 1
+

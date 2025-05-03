@@ -8,39 +8,17 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 # Design Pillar Draft
 
-## Tell a story
+## The round must progress
 
-* Every round is a story.
-* Every player is a character in that story.
-* Every story should follow a dramatic curve.
-* Every story should have challenges and hardships.
-* Every story should have drama, antagonists and protagonsists.
-* Players should be encouraged to contribute to the story.
-* Players should be deeply affected by the story.
-* Prefer encouraging players to interact with the story via approaches which generate a wide range of possible resolutions for the characters involved.
-* Mechanics that aim to impact the story should avoid being easilly ignorable, and should aim to prevent other players from easily ignoring them.
+- The round should feel like it is always progressing, and events are building up from each other.
+- Events that can significantly impact the station should have a significant build-up.
+- Items that could be used by antagonists to have a major impact on the round should require some effort to obtain.
 
-## Risk, Reward And Consequences
+## Success and failure should be interesting
 
-* There should be no way to perfect a system, the game thrives when there is an emergency on the station.
-* Systems should not be designed in such a way that only an antagonist can cause problems.
-* Prefer increasing the risk along with the reward, rather than methods that have a single, avoidable failure mode.
-
-## Deep Player Interactions
-
-* The game is best when it is driven by the actions of the players.
-* Allow player choices to have wide-reaching and secondary consequences.
-* Allow systems to interact with other systems.
-* Every player should be able to have an impact on the station, and the round as a whole
-
-## Character over Player
-
-* The game is a roleplaying game, with deep focus on characters.
-* Elements of player skill should be de-prioritised in favour of elements of character skill.
-* Player skill should play a minor part compared to the situation and attributes of your character.
-* The player should be able to create a character which has attributes based on personality traits they want to express.
-* These attributes should affect their playstyle mechanically.
-* Prioritise weaker characters that struggle in combat over rules that prohibit combat.
+- Design around creating scenarios in which the player could both succeed or fail.
+- Succeeding or failing should create highlights of a round.
+- Do not restrict players out of a mechanic entirely, instead give them chances to have meaningful consequences as a result of failure.
 
 # User Experience Requirements
 

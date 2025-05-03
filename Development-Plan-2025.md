@@ -52,7 +52,7 @@ Defined by action, chaos and the freedom to have fun:
 
 **Story**
 
-While not lacking action, story is defined by storybeats, drama and the characters as they progress through their journey in space.
+While not lacking action, story is defined by highly impactful storybeats, drama and, the characters as they progress through their journey in space.
 - Prioritise character mechanics such as skills.
 - Certain actions are restricted to specific jobs, characters are important.
 - More restrictions on what players can do and be.

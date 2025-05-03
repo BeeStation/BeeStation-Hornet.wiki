@@ -68,7 +68,7 @@ While not lacking action, story is defined by highly impactful storybeats, drama
 
 **Gimmick**
 
-Focus on forced roleplay in a free sandbox environment, with interactions that are inconsequential, primarilly around talking.
+Focus on forced roleplay in a free sandbox environment, with interactions that are inconsequential, primarilly around talking and non-combat mechanics.
 - Strict rules governing roleplay.
 - Strict powergaming rules.
 - No requirement to be hostile as an antagonist.

@@ -31,7 +31,7 @@ Key Questions:
   - Depends on the over-arching goal of the server. Story = important, Action = Less important.
   - Theres different ways you can make a satisfying system, but nothing should be made impossible with low-skill. Nothing should be abritrarilly debuffed. An untrained person might be worse at using a gun, but the bullet should still do the same amount of damage.
 - Should players expect to have rounds where they lose their character and are forced to play as another character? Should players always be able to respawn as their character no matter what?
-  - For example: If you are not a surgeon, you can still do surgery but you will have actual consequence if you fail.
+  - For example: If you are not a surgeon, you can still do surgery but you will have actual consequence if you fail. Consequences can make for interesting stories, and random pure luck scenarios can also create a D&D campaign. If you restrict it fully, you limit the number of interesting outcomes.
 - Should you show numbers to the player like surgery success chance?
   - Showing the numbers like disco elysium can be nice, but on one hand numbers can be bad in the roleplay.
   - What if instead of a number, you colour the text?

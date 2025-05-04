@@ -24,9 +24,10 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 
 ## The Station vs The Threats
 
-- The station should be able to visably see the progress of the threats, even if they don't know who the threat is.
+- The station should be able to visibly see the progress of the threats, even if they don't know who the threat is.
 - The station should have an overarching goal, and the crew should be motivated to support that goal.
 - The threats should have ultimate goals which are motivated by stopping/delaying the station's goal.
+- The threat should always progress and that progression should have an impact on the station's crew, at the minimum through visible progress.
 
 # User Experience Requirements
 

@@ -22,6 +22,12 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - Bad situations should be determined by randomness, there should be limitations about guaranteed success.
 - When designing an environmental hazard, use a probability based system to determine when bad things happen.
 
+## The Station vs The Threats
+
+- The station should be able to visably see the progress of the threats, even if they don't know who the threat is.
+- The station should have an overarching goal, and the crew should be motivated to support that goal.
+- The threats should have ultimate goals which are motivated by stopping/delaying the station's goal.
+
 # User Experience Requirements
 
 These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.

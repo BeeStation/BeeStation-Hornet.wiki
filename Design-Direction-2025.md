@@ -19,6 +19,8 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - Design around creating scenarios in which the player could both succeed or fail.
 - Succeeding or failing should create highlights of a round.
 - Do not restrict players out of a mechanic entirely, instead give them chances to have meaningful consequences as a result of failure.
+- Bad situations should be determined by randomness, there should be limitations about guaranteed success.
+- When designing an environmental hazard, use a probability based system to determine when bad things happen.
 
 # User Experience Requirements
 

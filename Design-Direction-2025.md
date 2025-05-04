@@ -29,6 +29,13 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - The threats should have ultimate goals which are motivated by stopping/delaying the station's goal.
 - The threat should always progress and that progression should have an impact on the station's crew, at the minimum through visible progress.
 
+## Play your role in the story
+
+- Every character has a role which they are encouraged to play.
+- Mechanics should encourage players to be playing their role.
+- Mechanics should spawn interesting situations based on the character choices that a player makes.
+- The world should be consistent and immersive, the laws of physics should be changed by character skill.
+
 # User Experience Requirements
 
 These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.

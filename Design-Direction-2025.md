@@ -34,7 +34,6 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - Every character has a role which they are encouraged to play.
 - Mechanics should encourage players to be playing their role.
 - Mechanics should spawn interesting situations based on the character choices that a player makes.
-- The world should be consistent and immersive, the laws of physics should be changed by character skill.
 
 # User Experience Requirements
 

@@ -35,6 +35,16 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - Mechanics should encourage players to be playing their role.
 - Mechanics should spawn interesting situations based on the character choices that a player makes.
 
+# Developer Constitution
+
+## Balancing for the sake of balance
+
+All retroactive balancing must be performed around one of the following things:
+- Increasing the number of ways in which an item can be used.
+- Increasing the number of interesting situations that can come out of using an item.
+- Increasing how fun it is to use an item.
+- Preventing an item from being unfun and unfair to be against. This requires trends and sentiment to support it, as this is the most likely to lead to unfun balancing. One off and exceptional scenarios should consider rebalancing under one of the other terms, to make the item more widely usable before attempting to remove that use under this rule.
+
 # User Experience Requirements
 
 These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.

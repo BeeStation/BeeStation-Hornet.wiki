@@ -45,6 +45,10 @@ All retroactive balancing must be performed around one of the following things:
 - Increasing how fun it is to use an item.
 - Preventing an item from being unfun and unfair to be against. This requires trends and sentiment to support it, as this is the most likely to lead to unfun balancing. One off and exceptional scenarios should consider rebalancing under one of the other terms, to make the item more widely usable before attempting to remove that use under this rule.
 
+## Consistency over Independant Function
+
+Features that achieve their goals may be rejected if they do not fit the design pillars, as it is better to create a consistent experience that a collection of conflicting but working mechanics.
+
 # User Experience Requirements
 
 These requirements are not necessarilly linked to the overall design goals of the server, but are instead focused on how players play the game.

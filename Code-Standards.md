@@ -213,6 +213,7 @@ These rules enforce code style. They have no effect on the compiled code, but ar
 - Always use appropriate proc and variable names. These should be descriptive but not too long.
   - `for(var/i in 1 to 10)` is accepted as standard programming convention for `for` loops that iterate between 2 numbers. j and k can be used for embedded for loops.
   - Single capital letter variable names are not permitted, even if they make sense for the path: `/mob/living/carbon/human/H` is not allowed.
+- Proc parameters should not start with `var/`
 
 ```dm
 /datum
@@ -222,6 +223,9 @@ These rules enforce code style. They have no effect on the compiled code, but ar
 /datum/test
 	b = 3
 	var/c = 7
+
+/datum/proc/example(first, datum/second, list/third)
+	return
 ```
 
 ## Variable access

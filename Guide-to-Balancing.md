@@ -33,6 +33,13 @@ These tips won’t guarantee perfect balance but can inspire better design:
 
 These are guidelines, not strict rules—deviate as needed to enhance gameplay.
 
+## Speculative Balance
+
+Before an item has been added to the game, you will need to make some balancing decisions around that. At this point there is no evidence that something will be a problem, so in general you should:
+- Include things that align with the guidelines above.
+- Prefer decisions that allow for more scenarios to emerge, rather than ones that restrict it.
+- Prefer decisions that are fun, if they turn out to be a problem then they can be adjusted later but it would be a mistake to prematurely remove the fun from your mechanics.
+
 ## Balancing Considerations
 
 Balancing requires weighing goals against potential downsides.

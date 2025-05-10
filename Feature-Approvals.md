@@ -33,3 +33,5 @@ Money could be a great feature for encouraging interaction and drama between non
 **Other Thoughts**
 
 While usually a single department/person holding a monopoly would be the worst case scenario for an economy, but here we can use it as an interesting storypoint and a way to create more interaction/drama.
+
+This would pave the way for more interesting non-antagonist drama, with crime mechanics allowing the generation of capital while providing some minor detriment to security (encouarging them to stop you).

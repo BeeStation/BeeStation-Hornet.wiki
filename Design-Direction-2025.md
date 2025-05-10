@@ -35,6 +35,11 @@ This document is to be reviewed in 2026 and will be expanded as new ones come to
 - Mechanics should encourage players to be playing their role.
 - Mechanics should spawn interesting situations based on the character choices that a player makes.
 
+## Low Barrier to Entry
+
+- The game shouldn't require reading a mountain of extreme rules and lore before you can play.
+- The game should naturally revela the information that players need to fit into the world.
+
 # Developer Constitution
 
 ## Balancing for the sake of balance

@@ -18,6 +18,40 @@ We often face issues in development with constantly changing directions, and man
 - PR acceptance
 - Advice given to contributors planning new content
 
+## Meeting 1
+
+### Requirements
+A list of requirements.
+    • Do not completely prevent a player from achieving a result due to their character creation choices. Instead promote interesting choice branches.
+    • Do not introduce high populations (over 20 players) as a requirement for core mechanics.
+    • Low population rounds must be playable.
+### Goals & Antagonists
+    • The crew of the station must be aligned via a common goal.
+    • The crew have motivation to want progress towards the goal to be furthered.
+    • The crew have incentives to not seek out and aid antagonists.
+    • The antagonists have motivation to want progress towards the goal to be hindered.
+    • When the antagonists/crew are making progress, this progress is visible to the other team. This prevents rounds stagnating.
+    • Mechanics should not encourage crew to seek out conversion on purpose.
+    • Antagonists should have some objectives to guide them in the correct direction and mechanics which make creating interesting events more rewarding.
+### Round Intensity
+    • Strike a middle-ground between climactic finishes and not being too chaotic to achieve that, not all players will be able to be a part of the main events.
+    • The round must feel like it is progressing.
+    • Sudden events with no warning outside of the station’s control should not change the course of the round.
+    • Design mechanics which push away from normalcy and tedium.
+### Roleplay
+    • Players are expected to play their role.
+    • All mechanics should maximise the number of possible paths through a roleplay scenario – scalable objectives > fixed outcome.
+    • Players should be incentivised to act as their role.
+### Away Locations
+    • Promote high levels of interaction between the away crew and station crew.
+    • Players should need to venture into away locations during emergency situations rather than having roles dedicated to being off-station.
+    • High-risk, high-reward.
+    • Have missions organised by command, made up of regular crew roles, rather than dedicated away-mission roles.
+    • Captain and command should not leave the station.
+### Command / Departments
+    • Command should be granted tools to manage their department, over tools which improve their capabilities – command roles are managers, not elites at that job.
+    • Departments should be dedicated towards progressing the central station objective.
+
 ## Key Questions:
 
 - How can we make sure that our direction aligns with what players want, especially if players generally desire contradictory things (wanting a roleplaying environment, while wanting to maintain a full, restrictionless sandbox)?
@@ -26,6 +60,10 @@ We often face issues in development with constantly changing directions, and man
 - What should be done with PRs that violate the pillars, how strict should we be?
 
 ## Direction Decisions:
+
+<details>
+
+<summary>Unprocessed meeting minutes</summary>
 
 Key Questions:
 - How should we treat character skills vs the player's skills. How important should items be vs the character's skills, if an assistant picks up a gun should they be as strong as a security officer?
@@ -129,7 +167,11 @@ Key Questions:
   - Don't let antagonists be friendly.
   - You have to play as your role.
 
+</details>
+
 ## Directions
+
+Below are a list of 3 general server directions based on the characteristics and mechanics of those servers. Bee plans to be a mix between action and story, partly embracing the chaotic roleplay element that we have been well known for in the past, with an emphasis on creating interesting events and stories rather than a focus on winning.
 
 **Action**
 

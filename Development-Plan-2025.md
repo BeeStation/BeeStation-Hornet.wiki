@@ -2,12 +2,13 @@ This lists the current plans for Beestation development in 2025.
 
 This list is not exhaustive and will be updated as the plan develops.
 
-|Milestone|Deadline|Involved|
-|-|-|-|
-|Initial meetings & discussions at the head level to get an understanding of the desired design direction for the server. Ensure that vague terms such as roleplay are well-defined.|May|Head Staff|
-|Draft at least 4 key design pillars based on prior discussions.|May/June|Maintainers|
-|Finalize and publish key design pillars. These will serve as a development authority and will be immutable and enforced on PRs.|June|Maintainers|
-|Draft a set of major, but implementable, changes for the server following these design directions. These will avoid being too specific so that contributors remain free to work on the implementation details themselves.|July|Maintainers/Contributors?|
+|Milestone|Deadline|Involved|Status|
+|-|-|-|-|
+|Initial meetings & discussions at the head level to get an understanding of the desired design direction for the server. Ensure that vague terms such as roleplay are well-defined.|May|Head Staff|Completed|
+|Discuss the station goal, antagonist/crew design direction, and away location design.|Mid May|Maintainers|Planned|
+|Create the design pillars for the server.|TBD|TBD|TBD|
+|Create a content policy for new things being added to the game.|TBD|TBD|TBD|
+
 
 ## Preface:
 

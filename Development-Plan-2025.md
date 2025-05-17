@@ -18,6 +18,44 @@ We often face issues in development with constantly changing directions, and man
 - PR acceptance
 - Advice given to contributors planning new content
 
+## Meeting 2
+
+<details>
+<summary>
+Raw Notes
+</summary>
+
+Unlocking stuff through research = we already had this shit
+Passive roleplay
+
+    • Roles should matter. Stay in your lane, anti-sandbox.
+    • Not heavily based on player skills. Character skills should matter a lot.
+    • Things going wrong is normal.
+    • D&D – Failures and successes are both funs.
+    • Every man for themselves, everyone has a goal but 
+    • Chemist only limiting factor is the cell, which can be mass produced and instantly sswitched.
+        ◦ Rkz – Botany/chemist being botany/chemists. Babysitting plants sucks.
+        ◦ Ruko – Economy: Resources should be consumed, resources should require sustaining.
+            ▪ Cross-department interactions.
+            ▪ The station needs to not just be able to produce everything.
+            ▪ Every department should import and export something.
+            ▪ Departments need to have a bounty system.
+    • Something should happen, don’t let rounds be stale
+    • Something to do with dead time
+    • Have a purpose
+    • Believable setting
+    • Competing hierarchies inter-department (conflicting interests, or outside forces from Nanotrasen)
+    • Illegal services – Good for you but bad for others
+    • CEV eris style completely independent departments.
+    • Mine for money on lavaland.
+    • Lathe tax - 
+    • Tie antagonist spawning to a security spawning which is visible.
+    • Off-station roles shouldn’t be antagonists.
+    • Economy – Prices randomized to make rounds more unique.
+    • Maintain station orbit
+
+</details>
+
 ## Meeting 1
 
 ### Requirements

@@ -20,6 +20,9 @@ We often face issues in development with constantly changing directions, and man
 
 ## Meeting 2
 
+Key server points:
+- Economy: Maintain transactions between both departments and individuals. The lack of a currency (be it materials, money, research, power, or whatever) drives drama and facilities these transactions.
+
 <details>
 <summary>
 Raw Notes
@@ -34,8 +37,8 @@ Passive roleplay
     • D&D – Failures and successes are both funs.
     • Every man for themselves, everyone has a goal but 
     • Chemist only limiting factor is the cell, which can be mass produced and instantly sswitched.
-        ◦ Rkz – Botany/chemist being botany/chemists. Babysitting plants sucks.
-        ◦ Ruko – Economy: Resources should be consumed, resources should require sustaining.
+        ◦ Botany/chemist being botany/chemists. Babysitting plants sucks.
+        ◦ Economy: Resources should be consumed, resources should require sustaining.
             ▪ Cross-department interactions.
             ▪ The station needs to not just be able to produce everything.
             ▪ Every department should import and export something.

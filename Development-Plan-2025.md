@@ -18,7 +18,7 @@ We often face issues in development with constantly changing directions, and man
 - PR acceptance
 - Advice given to contributors planning new content
 
-## Meeting 2
+## Meeting 2 - Design Pillars
 
 ### Contribute to the round’s story
     • Players should matter, and their existence should be important.
@@ -81,7 +81,7 @@ Passive roleplay
 
 </details>
 
-## Meeting 1
+## Meeting 1 - Requirements & Server Direction
 
 ### Requirements
 A list of requirements.

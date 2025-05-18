@@ -20,8 +20,30 @@ We often face issues in development with constantly changing directions, and man
 
 ## Meeting 2
 
-Key server points:
-- Economy: Maintain transactions between both departments and individuals. The lack of a currency (be it materials, money, research, power, or whatever) drives drama and facilities these transactions.
+### Contribute to the round’s story
+    • Players should matter, and their existence should be important.
+    • Mechanics should encourage players to contribute towards the round.
+    • Mechanics should not overshadow the existence of a department/role.
+### Play your character
+    • Emphasis on character skills over player skill.
+    • Encourage players to act in the way that their character should.
+### No stale rounds
+    • All mechanics should encourage players to act in an interesting way, avoid allowing players to make their rounds boring.
+    • There should never be an entirely peaceful round.
+    • Mechanics should avoid normalcy and procedure, encourage players to travel between departments and interact with other players.
+    • Prefer mechanics which involve other players to drive their game state.
+    • Emphasis on well-communicated random chance.
+    • Keep gameplay interesting and fun throughout the round.
+### Success & failure
+    • Both failure and successes make for an interesting round.
+    • Don’t limit a player’s ability to do something by completely blocking them, instead give them the chance for serious and substantial consequences should they be unskilled.
+    • Instead of defining deterministic success/fail failure states, use probabilistic failure modes where higher rewards incur greater chance of risk.
+### Drive the economy
+    • Every interaction is a transaction.
+    • Every department has expenses and profits, they need to have transactions with the other departments to function.
+    • Every player needs money to perform their job duties.
+    • The lack of a currency drives conflict between players and departments.
+    • Nothing is completely free, machines requires a resource to be maintained.
 
 <details>
 <summary>

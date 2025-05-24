@@ -1,0 +1,1 @@
+The core lore section on our public wiki details the high-level information you need to know to start creating content that aligns with our vision: https://wiki.beestation13.com/view/Lore

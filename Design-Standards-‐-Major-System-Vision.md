@@ -101,8 +101,8 @@ This section outlines the design vision for specific major systems in the game. 
 
 - CentCom admin reports replaced with the ability to message the station as other companies also in the orbit of Lavaland.
 
-- Stronghold security is a defense company with emphasised military ranks instead of corporate ones.
+- Auri Private Security is a defense company with emphasised military ranks instead of corporate ones.
 
-- Stronghold security operates Nanotrasen’s emergency response teams and other military assets that can deployed to the station.
+- Auri Private Security operates Nanotrasen’s emergency response teams and other military assets that can deployed to the station.
 
 - The station evacuates to Space Station 11, which is largely the same as Central Command but thematically changed.

@@ -15,7 +15,7 @@ This section outlines the design vision for specific major systems in the game. 
 
 - Plasma is a rare resource and is extremely useful for each department.
 
-- Plasma is not used in the production of minor items/machines, and those which require fuel should use a generic fuel source instead (which will replace the current instances of plasma).
+- Plasma is not used in the production of common products, and those which require fuel should use a generic fuel source instead (which will replace the current instances of plasma).
 
 - Plasma is hard to come by and limited, it should never become effectively free.
 

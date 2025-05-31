@@ -27,7 +27,7 @@ This section outlines the design vision for specific major systems in the game. 
 
 - If the orbital height falls too low, the station enters an emergency state. This process is slow and takes time. After an amount of time, the station begins to burn up with fire destroying turfs slowly from one cardinal direction. The station is still recoverable at this point.
 
-- After a certain amount of time burning up, the station becomes salvageable and the round will end after it is destroyed. Crew are told to evacuate at this point.
+- After a certain amount of time burning up, the station becomes unsalvageable and the round will end after it is destroyed. Crew are told to evacuate at this point.
 
 - On maps without a station, this may be rethemed to an ‘earthquake stabilizer’, or some other thematic form, but will functionally work the same.
 

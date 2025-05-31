@@ -15,7 +15,8 @@ Design pillars may be used to argue for/against certain features, and help to gu
 ## No stale rounds
 - All mechanics should encourage players to act in an interesting way, avoid allowing players to make their rounds boring.
 - There should never be an entirely peaceful round.
-- Mechanics should avoid normalcy and procedure, encourage players to travel between departments and interact with other players.
+- Mechanics should encourage players to travel between departments and interact with other players.
+- Mechanics should encourage unique and eventful rounds, a core mechanic should not be able to be 100% perfected.
 - Prefer mechanics which involve other players to drive their game state.
 - Emphasis on well-communicated random chance.
 - Keep gameplay interesting and fun throughout the round.
@@ -26,7 +27,7 @@ Design pillars may be used to argue for/against certain features, and help to gu
 - Instead of defining deterministic success/fail failure states, use probabilistic failure modes where higher rewards incur greater chance of risk.
 
 ## Drive the economy
-- Every interaction is a transaction.
+- Transaction is the medium of interactions and drama.
 - Every department has expenses and profits, they need to have transactions with the other departments to function.
 - Every player needs money to perform their job duties.
 - The lack of a currency drives conflict between players and departments.

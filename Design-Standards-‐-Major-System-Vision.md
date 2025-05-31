@@ -4,7 +4,7 @@ This section outlines the design vision for specific major systems in the game. 
 
 - All antagonists should have mechanics that are appropriate for the role. Hired and trained syndicate agents should have uplinks and objectives, while creatures such as changelings and nightmares should have an innate drive (such as hunger) to act in an antagonistic way.
 - Antagonists should have a drive to perform antagonistic actions throughout the round, through time limited opportunities, continuous growth, or the requirement to satisfy a need.
-- The above push should avoid encouraging players to play in a ‘meta’ style that encourages rushing – introduce new opportunities periodically rather than at the completion of the previous one.
+- The above push should not be so strong and absolute that it encourages an overly optimised (and unfun) playstyle – introduce new opportunities periodically rather than at the completion of the previous one.
 - When an objective involves a player, there must be multiple different states that the target can be in for the objective to be completed. Forcing a target to be dead is quite limiting to gameplay, instead combine it with union win-conditions which emphasis the theming of the role. For example, a debt collector could have the objective to collect credits within a specified time limit, or kill the target if they fail to pay.
 - Antagonists should be powerful, when it comes to roleplay the player with the most power is the one who controls roleplay scenarios and this should generally be the antagonists.
 - Antagonists should not be able to easily wipe out the entirety of the station or security, however, and they should be controlled through dynamic to prevent rounds devolving into chaos.

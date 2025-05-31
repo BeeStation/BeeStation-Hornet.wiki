@@ -89,7 +89,7 @@ This section outlines the design vision for specific major systems in the game. 
 
 - This fuel is relatively expensive, but more than made up for by the power bills that they charge.
 
-- It should be difficult to completely destroy the engine, especially through only creating a suboptimal setup – the engine should be friendly towards new players setting it up.
+- It should be difficult to completely destroy the engine, create negative effects and consequences that are recoverable.
 
 - Players should have the option to run the engine hot, which will start to produce negative effects scaling up if they cannot sufficiently control the engine.
 

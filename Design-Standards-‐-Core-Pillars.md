@@ -27,7 +27,7 @@ Design pillars may be used to argue for/against certain features, and help to gu
 - Instead of defining deterministic success/fail failure states, use probabilistic failure modes where higher rewards incur greater chance of risk.
 
 ## Drive the economy
-- Transaction is the medium of interactions and drama.
+- Transactions are the medium of interactions and drama.
 - Every department has expenses and profits, they need to have transactions with the other departments to function.
 - Every player needs money to perform their job duties.
 - The lack of a currency drives conflict between players and departments.

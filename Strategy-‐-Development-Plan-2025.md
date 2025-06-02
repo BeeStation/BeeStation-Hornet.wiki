@@ -6,8 +6,9 @@ This list is not exhaustive and will be updated as the plan develops.
 |-|-|-|-|
 |Initial meetings & discussions at the head level to get an understanding of the desired design direction for the server. Ensure that vague terms such as roleplay are well-defined.|May|Head Staff|Completed|
 |Discuss the station goal, antagonist/crew design direction, and away location design.|Mid May|Maintainers|Completed|
-|Create the design pillars for the server.|TBD|TBD|Completed|
-
+|Create the design pillars for the server.|May|Head-Developer|Completed|
+|Publish Design Pillars|Early June|Head-Developer|Uncompleted|
+|Decide prioritisation of features.|June|Head-Developer|Uncompleted|
 
 ## Preface:
 

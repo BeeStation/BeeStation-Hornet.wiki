@@ -8,7 +8,7 @@ This list is not exhaustive and will be updated as the plan develops.
 |Discuss the station goal, antagonist/crew design direction, and away location design.|Mid May|Maintainers|Completed|
 |Create the design pillars for the server.|May|Head-Developer|Completed|
 |Publish Design Pillars|Early June|Head-Developer|Uncompleted|
-|Decide prioritisation of features.|June|Head-Developer|Uncompleted|
+|Decide on the format of a voluntary working group.|June|Head-Developer|Uncompleted|
 
 ## Preface:
 

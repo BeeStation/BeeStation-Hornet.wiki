@@ -10,6 +10,14 @@ This list is not exhaustive and will be updated as the plan develops.
 |Publish Design Pillars|Early June|Head-Developer|Uncompleted|
 |Decide on the format of a voluntary working group.|June|Head-Developer|Uncompleted|
 
+## Developer Role
+
+- Role provided when requested, can leave at any time.
+- Inactivity will result in the developer role being removed.
+- A non-staff role, but somewhere between contributor (discord role) and maintainer.
+- This role means that a contributor is willing to code new content to get towards the design goals.
+- Developers will be given specific instructions on things to code, however there will be discussion about what the next goals to reach are.
+
 ## Preface:
 
 We often face issues in development with constantly changing directions, and many different developers attempting to create a different experience. The current server direction is 'roleplay', however this needs refinement as over time we have shifted from a distinct 'chaotic roleplay' server into a server with an ambiguous identity. The purpose of this plan is to establish a more specific development direction for the server, so that we can better decide what features and content we want going forward. This will inform decisions on:

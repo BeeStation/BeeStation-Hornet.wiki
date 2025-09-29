@@ -7,4 +7,4 @@ This is a collection of direction decisions that have been asked before.
 - All new features must be justifiably unique, otherwise they should be a modification to the existing similar species.
 - All traits should be based off of organs, unless they reasonably apply to every cell in the species' body.
 
-# Character Skills
+# Skills / Stats

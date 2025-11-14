@@ -28,3 +28,9 @@ Below are a set of rules for contributing to the codebase, these are intended to
 
 - ⚠️ Any time you include a sound file, you must indicate where you sourced that file from and update sound/attributions.txt.
 - ⚠️ Any time you use content from somewhere else, if you cannot find a license then you are not allowed to use it.
+
+## Bounties
+
+- Pull-requests completed for a private bounty should **not** disclose this information on the pull-request, so that the PR is treated like normal.
+- Pull-requests for bounties do not get special exemptions to design rules and still need to be properly discussed prior to development, or may be closed upon completion.
+- Bounties should not be advertised on the Github, we do not facilitate bounties and all bounties are done privately outside of Beestation.

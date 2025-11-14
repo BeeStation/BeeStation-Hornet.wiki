@@ -14,7 +14,17 @@ Below are a set of rules for contributing to the codebase, these are intended to
 
 ## Design/Balance
 
-- Pull-requests 
+- Pull-requests that significantly touch design/balance must have a design goal in mind. This goal should be discussed to confirm that the intended goal aligns with the vision for the codebase.
+- Pull-requests may be testmerged prior to completion so that feedback can be gathered along the way.
+- The goal of early testing is to find the parts of the idea that need further tweaks. Pull-requests may be closed if the author is unable to adapt to these issues throughout development.
+
+Some general tips:
+- Don't be afraid to ask for testmerges, even in a somewhat early state.
+- Do not stick to your initial ideas, be prepared to change them at every test.
+- Identify a goal which explains how you want players to behave, do not try to achieve a specific theme/style as your goal as that limits the room for change.
+- Avoid setting your main goal as changing a specific mechanic, as this will result in over-focusing on one specific area and result in poor-quality in the other areas.
+- Discussing your ideas allows you to access information about similar ideas in the past which worked/failed.
+- Do not decide the entire implementation upfront, if your design is good then the implementation will come naturally as you continue to develop and test the idea.
 
 ## Ports
 

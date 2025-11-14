@@ -22,9 +22,12 @@ Some general tips:
 - Don't be afraid to ask for testmerges, even in a somewhat early state.
 - Do not stick to your initial ideas, be prepared to change them at every test.
 - Identify a goal which explains how you want players to behave, do not try to achieve a specific theme/style as your goal as that limits the room for change.
-- Avoid setting your main goal as changing a specific mechanic, as this will result in over-focusing on one specific area and result in poor-quality in the other areas.
 - Discussing your ideas allows you to access information about similar ideas in the past which worked/failed.
-- Do not decide the entire implementation upfront, if your design is good then the implementation will come naturally as you continue to develop and test the idea.
+- Do not decide all implementation details upfront, if your design is good then the implementation will come naturally as you continue to develop and test the idea.
+- When making specific changes, think about how this fits into the original goal.
+- Avoid creating goals to fit specific implementations, derive implementation details from the goal.
+- If it feels like a constant uphill battle, then take a step back and rethink the core idea.
+- Search for elegant solutions which have the most impact with the least amount of assumptions/changes, and do not require special conditions to handle specific scenarios.
 
 ## Ports
 
